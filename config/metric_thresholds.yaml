@@ -1,0 +1,87 @@
+# Metric Thresholds Configuration
+# Per-metric sensitivity thresholds for anomaly detection
+
+# Z-Score thresholds (lower = more sensitive)
+z_score_thresholds:
+  # Critical metrics - strict thresholds
+  error_rate_pct: 2.0
+  error_count: 2.0
+  db_error_rate_pct: 2.0
+  external_error_rate_pct: 2.0
+  latency_p99_ms: 2.5
+  latency_p95_ms: 2.5
+  jvm_heap_usage_pct: 2.5
+  gc_time_avg_ms: 2.5
+  
+  # Standard metrics - moderate thresholds
+  latency_avg_ms: 3.0
+  db_avg_ms: 3.0
+  db_p95_ms: 3.0
+  external_avg_ms: 3.0
+  cpu_avg_pct: 3.0
+  memory_used_pct: 3.0
+  
+  # Informational metrics - relaxed thresholds
+  throughput_avg: 3.5
+  total_transactions: 3.5
+  io_read_bytes: 3.5
+  io_write_bytes: 3.5
+
+# Metric criticality weights (for scoring)
+# 1.0 = most critical, 0.0 = least critical
+metric_criticality:
+  # Critical (1.0 - 0.9)
+  error_rate_pct: 1.0
+  error_count: 1.0
+  latency_p99_ms: 0.95
+  db_error_rate_pct: 0.95
+  external_error_rate_pct: 0.95
+  latency_p95_ms: 0.9
+  
+  # Important (0.89 - 0.7)
+  db_avg_ms: 0.85
+  latency_avg_ms: 0.8
+  db_p95_ms: 0.8
+  jvm_heap_usage_pct: 0.75
+  gc_time_avg_ms: 0.7
+  external_avg_ms: 0.7
+  
+  # Moderate (0.69 - 0.5)
+  cpu_avg_pct: 0.6
+  memory_used_pct: 0.6
+  cpu_total_pct: 0.6
+  swap_used_pct: 0.55
+  
+  # Informational (< 0.5)
+  throughput_avg: 0.4
+  total_transactions: 0.4
+  io_read_bytes: 0.3
+  io_write_bytes: 0.3
+
+# MAD scanner settings
+mad_scanner:
+  default_threshold: 3.5
+  
+# Changepoint detection settings
+changepoint:
+  min_segment_size: 5
+  max_changepoints: 3
+  penalty: 10.0
+
+# Correlation settings
+correlation:
+  min_correlation: 0.6
+  min_shared_buckets: 2
+
+# Scoring weights
+scoring:
+  weight_deviation: 0.35
+  weight_duration: 0.25
+  weight_criticality: 0.25
+  weight_correlation: 0.15
+  
+# Severity thresholds (score-based)
+severity_thresholds:
+  critical: 2.0
+  high: 1.5
+  medium: 1.0

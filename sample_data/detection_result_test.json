@@ -1,0 +1,377 @@
+{
+  "app_id": "50540",
+  "incident_time": "2026-02-02T07:52:34.757563+00:00",
+  "total_buckets": 97,
+  "bucket_interval_minutes": 15,
+  "mad_summary": {
+    "total_metrics_scanned": 7,
+    "metrics_with_anomalies": 5,
+    "unique_anomaly_buckets": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "flagged_metrics": [
+      {
+        "metric": "latency_avg_ms",
+        "flagged_count": 20,
+        "buckets": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96
+        ],
+        "max_z_score": 29.944080124688746
+      },
+      {
+        "metric": "db_avg_ms",
+        "flagged_count": 20,
+        "buckets": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96
+        ],
+        "max_z_score": 56.571734407458266
+      },
+      {
+        "metric": "error_rate_pct",
+        "flagged_count": 20,
+        "buckets": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96
+        ],
+        "max_z_score": 59.66933730606822
+      },
+      {
+        "metric": "throughput_avg",
+        "flagged_count": 20,
+        "buckets": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96
+        ],
+        "max_z_score": 13.786945890055398
+      },
+      {
+        "metric": "jvm_heap_usage_pct",
+        "flagged_count": 20,
+        "buckets": [
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96
+        ],
+        "max_z_score": 6.966897152325706
+      }
+    ]
+  },
+  "changepoints": [
+    {
+      "metric": "latency_avg_ms",
+      "bucket": 75,
+      "timestamp": "2026-02-02T02:37:34.192860+00:00",
+      "confidence": 1.0,
+      "shift_magnitude": 605.05
+    },
+    {
+      "metric": "db_avg_ms",
+      "bucket": 75,
+      "timestamp": "2026-02-02T02:37:34.192860+00:00",
+      "confidence": 1.0,
+      "shift_magnitude": 532.03
+    },
+    {
+      "metric": "error_rate_pct",
+      "bucket": 75,
+      "timestamp": "2026-02-02T02:37:34.192860+00:00",
+      "confidence": 1.0,
+      "shift_magnitude": 12.04
+    },
+    {
+      "metric": "throughput_avg",
+      "bucket": 75,
+      "timestamp": "2026-02-02T02:37:34.192860+00:00",
+      "confidence": 1.0,
+      "shift_magnitude": 643.45
+    },
+    {
+      "metric": "jvm_heap_usage_pct",
+      "bucket": 45,
+      "timestamp": "2026-02-01T19:07:34.192860+00:00",
+      "confidence": 0.62,
+      "shift_magnitude": 19.21
+    },
+    {
+      "metric": "jvm_heap_usage_pct",
+      "bucket": 75,
+      "timestamp": "2026-02-02T02:37:34.192860+00:00",
+      "confidence": 1.0,
+      "shift_magnitude": 34.7
+    }
+  ],
+  "primary_changepoint": 75,
+  "baselines": {
+    "cpu_avg_pct": {
+      "mean": 34.43,
+      "std": 4.76,
+      "median": 34.31,
+      "sample_count": 75
+    },
+    "memory_used_pct": {
+      "mean": 60.05,
+      "std": 2.87,
+      "median": 60.21,
+      "sample_count": 75
+    },
+    "latency_avg_ms": {
+      "mean": 150.38,
+      "std": 16.81,
+      "median": 150.96,
+      "sample_count": 75
+    },
+    "db_avg_ms": {
+      "mean": 50.75,
+      "std": 8.55,
+      "median": 50.25,
+      "sample_count": 75
+    },
+    "error_rate_pct": {
+      "mean": 0.47,
+      "std": 0.22,
+      "median": 0.47,
+      "sample_count": 75
+    },
+    "throughput_avg": {
+      "mean": 1004.44,
+      "std": 47.33,
+      "median": 1009.09,
+      "sample_count": 75
+    },
+    "jvm_heap_usage_pct": {
+      "mean": 55.59,
+      "std": 3.92,
+      "median": 55.48,
+      "sample_count": 75
+    }
+  },
+  "anomalies": [
+    {
+      "rank": 1,
+      "metric": "error_rate_pct",
+      "source": "traces-apm",
+      "severity": "CRITICAL",
+      "score": 2.815,
+      "window": {
+        "start_bucket": 50,
+        "end_bucket": 96,
+        "duration": 21
+      },
+      "baseline": {
+        "mean": 0.47,
+        "std": 0.22
+      },
+      "observed": {
+        "avg": 13.12,
+        "max": 19.32
+      },
+      "z_score_max": 85.88,
+      "deviation_pct": 2667.14
+    },
+    {
+      "rank": 2,
+      "metric": "db_avg_ms",
+      "source": "traces-apm",
+      "severity": "CRITICAL",
+      "score": 2.762,
+      "window": {
+        "start_bucket": 77,
+        "end_bucket": 96,
+        "duration": 20
+      },
+      "baseline": {
+        "mean": 50.75,
+        "std": 8.55
+      },
+      "observed": {
+        "avg": 634.95,
+        "max": 764.86
+      },
+      "z_score_max": 83.51,
+      "deviation_pct": 1151.09
+    },
+    {
+      "rank": 3,
+      "metric": "latency_avg_ms",
+      "source": "traces-apm",
+      "severity": "CRITICAL",
+      "score": 2.596,
+      "window": {
+        "start_bucket": 15,
+        "end_bucket": 96,
+        "duration": 21
+      },
+      "baseline": {
+        "mean": 150.38,
+        "std": 16.81
+      },
+      "observed": {
+        "avg": 785.89,
+        "max": 927.77
+      },
+      "z_score_max": 46.24,
+      "deviation_pct": 422.61
+    },
+    {
+      "rank": 4,
+      "metric": "throughput_avg",
+      "source": "traces-apm",
+      "severity": "MEDIUM",
+      "score": 1.147,
+      "window": {
+        "start_bucket": 77,
+        "end_bucket": 96,
+        "duration": 20
+      },
+      "baseline": {
+        "mean": 1004.44,
+        "std": 47.33
+      },
+      "observed": {
+        "avg": 297.88,
+        "max": 377.2
+      },
+      "z_score_max": 16.59,
+      "deviation_pct": 70.34
+    },
+    {
+      "rank": 5,
+      "metric": "jvm_heap_usage_pct",
+      "source": "metrics-apm",
+      "severity": "MEDIUM",
+      "score": 1.009,
+      "window": {
+        "start_bucket": 6,
+        "end_bucket": 96,
+        "duration": 21
+      },
+      "baseline": {
+        "mean": 55.59,
+        "std": 3.92
+      },
+      "observed": {
+        "avg": 90.63,
+        "max": 99.68
+      },
+      "z_score_max": 11.26,
+      "deviation_pct": 63.03
+    }
+  ],
+  "severity_summary": {
+    "total": 5,
+    "CRITICAL": 3,
+    "HIGH": 0,
+    "MEDIUM": 2,
+    "LOW": 0
+  }
+}

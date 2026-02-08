@@ -1,0 +1,29 @@
+[
+  {
+    "alert_id": "alert_db_connection_exhaustion_8879",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T10:29:36.187177",
+    "alert_rule": "DatabaseConnectionPoolLow",
+    "alert_desc": "Connection pool utilization above 90%",
+    "occurrence": 1,
+    "status": "firing"
+  },
+  {
+    "alert_id": "alert_db_connection_exhaustion_4336",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T10:59:36.187177",
+    "alert_rule": "DatabaseLatencyHigh",
+    "alert_desc": "Database query latency exceeded 500ms",
+    "occurrence": 1,
+    "status": "firing"
+  },
+  {
+    "alert_id": "alert_db_connection_exhaustion_155",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T11:29:36.187177",
+    "alert_rule": "ApplicationErrorRateHigh",
+    "alert_desc": "Error rate exceeded 10%",
+    "occurrence": 1,
+    "status": "firing"
+  }
+]

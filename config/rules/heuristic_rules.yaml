@@ -1,0 +1,1008 @@
+# Robocop Heuristic Rules Configuration
+# Version: 2.0
+# Description: Comprehensive YAML-based rules for automated incident RCA
+#
+# Data Sources (143 fields total):
+#   ✅ Elastic Traces (32 fields) - latency, throughput, errors, external, DB
+#   ✅ Elastic Process (47 fields) - CPU, memory, IO, FD, threads
+#   ✅ Elastic System (64 fields) - CPU, memory, swap, disk, network, filesystem
+#   ✅ Grafana Alerts (6 fields) - alert_id, app_id, timestamp, rule, desc, occurrence
+#
+# Join Key: host_hostnames (traces) → hostname (process/system)
+
+# ============================================================
+# GLOBAL SETTINGS
+# ============================================================
+
+global_settings:
+  partial_match:
+    enabled: true
+    min_conditions_met: 2
+    min_weighted_score: 0.5
+    report_partial: true
+  
+  confidence:
+    full_match_base: 0.90
+    partial_match_base: 0.65
+    evidence_boost_cap: 0.15
+  
+  thresholds:
+    spike_ratio_default: 2.0
+    drop_ratio_default: 0.5
+
+# ============================================================
+# FIELD MAPPINGS (Logical Name → Source Field)
+# ============================================================
+
+field_mappings:
+  # Traces - Latency
+  latency_avg_ms: {source: traces, field: latency_avg_ms}
+  latency_p95_ms: {source: traces, field: latency_p95_ms}
+  latency_max_ms: {source: traces, field: latency_max_ms}
+  
+  # Traces - Errors
+  error_rate: {source: traces, field: error_rate}
+  error_count: {source: traces, field: error_count}
+  
+  # Traces - Throughput
+  throughput_avg_ms: {source: traces, field: throughput_avg_ms}
+  
+  # Traces - External
+  external_avg_ms: {source: traces, field: external_avg_ms}
+  external_error_rate: {source: traces, field: external_error_rate}
+  external_p99_ms: {source: traces, field: external_p99_ms}
+  
+  # Traces - Database
+  db_avg_ms: {source: traces, field: db_avg_ms}
+  db_error_rate: {source: traces, field: db_error_rate}
+  db_p95_ms: {source: traces, field: db_p95_ms}
+  
+  # System - CPU
+  sys_cpu_total_pct_avg: {source: system, field: cpu_total_pct_avg}
+  sys_cpu_total_pct_max: {source: system, field: cpu_total_pct_max}
+  
+  # System - Memory
+  sys_memory_actual_used_pct_avg: {source: system, field: memory_actual_used_pct_avg}
+  sys_memory_actual_used_pct_max: {source: system, field: memory_actual_used_pct_max}
+  
+  # System - Swap
+  sys_swap_used_pct_avg: {source: system, field: swap_used_pct_avg}
+  sys_swap_used_pct_max: {source: system, field: swap_used_pct_max}
+  
+  # System - Disk
+  sys_diskio_io_time_ms: {source: system, field: diskio_io_time_ms}
+  sys_filesystem_used_pct_avg: {source: system, field: filesystem_used_pct_avg}
+  
+  # System - Network
+  sys_network_in_errors: {source: system, field: network_in_errors}
+  sys_network_out_errors: {source: system, field: network_out_errors}
+  
+  # System - Process
+  sys_process_zombie: {source: system, field: process_zombie}
+  
+  # Process - FD
+  proc_fd_open_max: {source: process, field: fd_open_max}
+  proc_fd_limit_soft: {source: process, field: fd_limit_soft}
+  proc_fd_usage_pct: {source: correlated, field: proc_fd_usage_pct}
+  
+  # Process - Threads
+  proc_num_threads_max: {source: process, field: num_threads_max}
+  
+  # Process - Memory
+  proc_memory_rss_pct_max: {source: process, field: memory_rss_pct_max}
+
+# ============================================================
+# HEURISTIC RULES (15+ Rules)
+# ============================================================
+
+rules:
+
+  # ================================================================
+  # APPLICATION-LEVEL RULES (1-6)
+  # ================================================================
+
+  # RULE 1: Database Connection Pool Exhaustion
+  - id: db_connection_exhaustion
+    name: Database Connection Pool Exhaustion
+    severity: CRITICAL
+    enabled: true
+    category: application
+    
+    description: >
+      Application cannot acquire database connections due to 
+      pool exhaustion, slow queries, or connection leaks.
+    
+    conditions:
+      - id: db_latency_spike
+        field: db_avg_ms
+        operator: spike_ratio
+        threshold: 3.0
+        weight: 0.30
+        description: DB query latency spiked significantly
+      
+      - id: error_spike
+        field: error_rate
+        operator: ">"
+        threshold: 5.0
+        weight: 0.25
+        description: Error rate exceeded 5%
+      
+      - id: latency_spike
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.25
+        description: Transaction latency spiked
+      
+      - id: db_error_spike
+        field: db_error_rate
+        operator: ">"
+        threshold: 2.0
+        weight: 0.20
+        description: Database errors increased
+    
+    evidence:
+      - id: grafana_db_alert
+        source: grafana_alerts
+        pattern: "database|pool|connection|jdbc|hikari"
+        boost: 0.10
+        description: Grafana alert related to database
+    
+    root_cause:
+      summary: Database Connection Pool Exhaustion
+      explanation: >
+        The application is unable to acquire database connections,
+        likely due to pool size limits, slow queries holding connections,
+        or connection leaks in the application code.
+      common_causes:
+        - Long-running or blocking database queries
+        - Insufficient connection pool size
+        - Connection leaks (connections not returned to pool)
+        - Database server performance issues
+    
+    actions:
+      - priority: 1
+        action: Check connection pool metrics
+        details: Review active connections, pool size, wait time in Elastic APM
+      - priority: 2
+        action: Analyze slow queries
+        details: Check database for long-running queries, blocking sessions
+      - priority: 3
+        action: Contact DBA team
+        details: Investigate table locks, connection limits, database health
+
+  # RULE 2: Downstream Service Timeout
+  - id: downstream_timeout
+    name: Downstream Service Timeout
+    severity: HIGH
+    enabled: true
+    category: application
+    
+    description: >
+      Downstream service latency or unavailability causing cascading failures.
+    
+    conditions:
+      - id: external_latency_spike
+        field: external_avg_ms
+        operator: spike_ratio
+        threshold: 3.0
+        weight: 0.35
+        description: External service latency spiked
+      
+      - id: external_errors
+        field: external_error_rate
+        operator: ">"
+        threshold: 5.0
+        weight: 0.30
+        description: External call errors exceeded 5%
+      
+      - id: overall_latency
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.20
+        description: Overall transaction latency increased
+      
+      - id: throughput_impact
+        field: throughput_avg_ms
+        operator: drop_ratio
+        threshold: 0.6
+        weight: 0.15
+        description: Throughput dropped due to blocked calls
+    
+    evidence:
+      - id: grafana_timeout_alert
+        source: grafana_alerts
+        pattern: "timeout|external|downstream|integration|api"
+        boost: 0.10
+        description: Timeout-related Grafana alert
+    
+    root_cause:
+      summary: Downstream Service Timeout
+      explanation: >
+        One or more downstream services are experiencing high latency
+        or are unavailable, causing timeouts and errors.
+      common_causes:
+        - Downstream service overload
+        - Network connectivity issues
+        - Downstream service deployment/restart
+        - Circuit breaker activation
+    
+    actions:
+      - priority: 1
+        action: Identify affected downstream
+        details: Check external_destinations in APM Traces
+      - priority: 2
+        action: Contact downstream team
+        details: Notify the team owning the slow/failing service
+
+  # RULE 3: Elevated Error Rate
+  - id: error_rate_spike
+    name: Elevated Error Rate
+    severity: HIGH
+    enabled: true
+    category: application
+    
+    description: >
+      Application error rate has spiked significantly.
+    
+    conditions:
+      - id: error_spike
+        field: error_rate
+        operator: ">"
+        threshold: 10.0
+        weight: 0.50
+        description: Error rate exceeded 10%
+      
+      - id: latency_variation
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 1.5
+        weight: 0.30
+        description: Latency shows variation
+      
+      - id: throughput_impact
+        field: throughput_avg_ms
+        operator: drop_ratio
+        threshold: 0.8
+        weight: 0.20
+        description: Slight throughput impact
+    
+    evidence:
+      - id: grafana_error_alert
+        source: grafana_alerts
+        pattern: "error|exception|failure|5xx|4xx"
+        boost: 0.10
+        description: Error-related Grafana alert
+    
+    root_cause:
+      summary: Elevated Error Rate
+      explanation: >
+        The application is experiencing elevated errors due to
+        code bugs, data issues, or service dependencies.
+      common_causes:
+        - Recent code deployment with bugs
+        - Invalid or malformed input data
+        - External service failures
+    
+    actions:
+      - priority: 1
+        action: Check error logs
+        details: Review application logs for exception details
+      - priority: 2
+        action: Check recent deployments
+        details: Verify if recent changes caused issues
+
+  # RULE 4: P95/P99 Latency Spike (Long-tail)
+  - id: latency_long_tail
+    name: Long-tail Latency Spike (P95/P99)
+    severity: MEDIUM
+    enabled: true
+    category: application
+    
+    description: >
+      P95/P99 latency spiked while average remains stable, indicating
+      a subset of requests experiencing degraded performance.
+    
+    conditions:
+      - id: p95_spike
+        field: latency_p95_ms
+        operator: spike_ratio
+        threshold: 2.5
+        weight: 0.40
+        description: P95 latency spiked significantly
+      
+      - id: avg_stable
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 1.3
+        weight: 0.30
+        description: Average latency relatively stable
+      
+      - id: error_low
+        field: error_rate
+        operator: "<"
+        threshold: 5.0
+        weight: 0.30
+        description: Error rate still low
+    
+    root_cause:
+      summary: Long-tail Latency Spike
+      explanation: >
+        A subset of requests are experiencing significantly higher latency,
+        possibly due to specific query patterns, cache misses, or resource contention.
+      common_causes:
+        - Cache miss storms
+        - Specific query patterns hitting cold data
+        - Lock contention for specific resources
+        - GC pauses affecting some requests
+    
+    actions:
+      - priority: 1
+        action: Analyze slow transactions
+        details: Filter APM traces by high latency to identify patterns
+      - priority: 2
+        action: Check cache hit rates
+        details: Verify cache performance for affected transactions
+
+  # RULE 5: Database P95 Latency Degradation
+  - id: db_p95_degradation
+    name: Database P95 Latency Degradation
+    severity: HIGH
+    enabled: true
+    category: application
+    
+    description: >
+      Database P95 latency degraded, indicating slow queries or contention.
+    
+    conditions:
+      - id: db_p95_spike
+        field: db_p95_ms
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.40
+        description: DB P95 latency spiked
+      
+      - id: db_avg_spike
+        field: db_avg_ms
+        operator: spike_ratio
+        threshold: 1.5
+        weight: 0.35
+        description: DB average also elevated
+      
+      - id: latency_impact
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 1.5
+        weight: 0.25
+        description: Overall latency impacted
+    
+    root_cause:
+      summary: Database P95 Latency Degradation
+      explanation: >
+        Database queries are experiencing tail latency issues,
+        likely due to lock contention, missing indexes, or full table scans.
+      common_causes:
+        - Missing or stale indexes
+        - Table locks or blocking queries
+        - Statistics out of date
+        - Schema changes
+    
+    actions:
+      - priority: 1
+        action: Check slow query log
+        details: Identify queries with high execution time
+      - priority: 2
+        action: Review execution plans
+        details: Check for full scans or inefficient joins
+
+  # RULE 6: External Service P99 Timeout
+  - id: external_p99_timeout
+    name: External Service P99 Timeout
+    severity: MEDIUM
+    enabled: true
+    category: application
+    
+    description: >
+      External service P99 latency approaching or exceeding timeout thresholds.
+    
+    conditions:
+      - id: external_p99_high
+        field: external_p99_ms
+        operator: ">"
+        threshold: 5000
+        weight: 0.50
+        description: External P99 exceeds 5 seconds
+      
+      - id: external_errors_rising
+        field: external_error_rate
+        operator: ">"
+        threshold: 2.0
+        weight: 0.30
+        description: External errors increasing
+      
+      - id: overall_latency
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 1.3
+        weight: 0.20
+        description: Overall latency impacted
+    
+    root_cause:
+      summary: External Service P99 Timeout
+      explanation: >
+        External service calls are approaching timeout limits,
+        risking cascading failures in the application.
+      common_causes:
+        - Downstream service degradation
+        - Network latency issues
+        - Connection pool saturation on external service
+    
+    actions:
+      - priority: 1
+        action: Check circuit breaker status
+        details: Verify if circuit breaker has tripped
+      - priority: 2
+        action: Increase timeout or implement fallback
+        details: Consider graceful degradation patterns
+
+  # ================================================================
+  # INFRASTRUCTURE-LEVEL RULES (7-12)
+  # ================================================================
+
+  # RULE 7: CPU Saturation
+  - id: cpu_saturation
+    name: CPU Saturation
+    severity: HIGH
+    enabled: true
+    category: infrastructure
+    
+    description: >
+      CPU resources are exhausted, causing performance degradation.
+    
+    conditions:
+      - id: cpu_high
+        field: sys_cpu_total_pct_avg
+        operator: ">"
+        threshold: 85.0
+        weight: 0.40
+        description: CPU usage exceeded 85%
+      
+      - id: latency_increase
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.30
+        description: Latency increased due to CPU contention
+      
+      - id: throughput_drop
+        field: throughput_avg_ms
+        operator: drop_ratio
+        threshold: 0.7
+        weight: 0.30
+        description: Throughput dropped
+    
+    evidence:
+      - id: grafana_cpu_alert
+        source: grafana_alerts
+        pattern: "cpu|processor|compute|throttl"
+        boost: 0.10
+        description: CPU-related Grafana alert
+    
+    root_cause:
+      summary: CPU Saturation
+      explanation: >
+        CPU resources are exhausted, causing request queuing and latency.
+      common_causes:
+        - Inefficient code or algorithms
+        - Unexpected traffic spike
+        - Background job competition
+    
+    actions:
+      - priority: 1
+        action: Check CPU metrics by process
+        details: Identify which process is consuming CPU
+      - priority: 2
+        action: Scale horizontally
+        details: Add more instances if traffic-related
+
+  # RULE 8: Memory Exhaustion / GC Pressure
+  - id: memory_exhaustion
+    name: Memory Exhaustion / GC Pressure
+    severity: CRITICAL
+    enabled: true
+    category: infrastructure
+    
+    description: >
+      System or process memory is exhausted, causing GC pressure or OOM risk.
+    
+    conditions:
+      - id: memory_high
+        field: sys_memory_actual_used_pct_avg
+        operator: ">"
+        threshold: 90.0
+        weight: 0.40
+        description: Memory usage exceeded 90%
+      
+      - id: proc_memory_high
+        field: proc_memory_rss_pct_max
+        operator: ">"
+        threshold: 85.0
+        weight: 0.30
+        description: Process RSS memory high
+      
+      - id: latency_increase
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.30
+        description: Latency increased due to GC pauses
+    
+    evidence:
+      - id: grafana_memory_alert
+        source: grafana_alerts
+        pattern: "memory|heap|oom|gc|garbage"
+        boost: 0.10
+        description: Memory-related Grafana alert
+    
+    root_cause:
+      summary: Memory Exhaustion / GC Pressure
+      explanation: >
+        System memory is exhausted, causing excessive GC and potential OOM.
+      common_causes:
+        - Memory leaks in application code
+        - Insufficient heap allocation
+        - Large object creation without cleanup
+    
+    actions:
+      - priority: 1
+        action: Check memory metrics
+        details: Review heap usage trends
+      - priority: 2
+        action: Capture heap dump
+        details: Analyze for memory leaks
+
+  # RULE 9: Swap Thrashing
+  - id: swap_thrashing
+    name: Swap Thrashing
+    severity: CRITICAL
+    enabled: true
+    category: infrastructure
+    
+    description: >
+      System is heavily using swap, causing severe performance degradation.
+    
+    conditions:
+      - id: swap_high
+        field: sys_swap_used_pct_avg
+        operator: ">"
+        threshold: 50.0
+        weight: 0.50
+        description: Swap usage exceeded 50%
+      
+      - id: memory_high
+        field: sys_memory_actual_used_pct_avg
+        operator: ">"
+        threshold: 95.0
+        weight: 0.30
+        description: Memory nearly exhausted
+      
+      - id: latency_spike
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 3.0
+        weight: 0.20
+        description: Severe latency impact
+    
+    root_cause:
+      summary: Swap Thrashing
+      explanation: >
+        System is heavily swapping, causing disk I/O overhead and latency.
+      common_causes:
+        - Insufficient RAM for workload
+        - Memory leak causing gradual exhaustion
+        - Too many processes competing for memory
+    
+    actions:
+      - priority: 1
+        action: Add more memory
+        details: Increase container/VM memory allocation
+      - priority: 2
+        action: Reduce memory footprint
+        details: Identify and fix memory leaks
+
+  # RULE 10: Disk I/O Saturation
+  - id: disk_io_saturation
+    name: Disk I/O Saturation
+    severity: HIGH
+    enabled: true
+    category: infrastructure
+    
+    description: >
+      Disk I/O is saturated, causing high latency for disk operations.
+    
+    conditions:
+      - id: io_time_high
+        field: sys_diskio_io_time_ms
+        operator: spike_ratio
+        threshold: 3.0
+        weight: 0.50
+        description: Disk I/O time spiked
+      
+      - id: latency_spike
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.30
+        description: Application latency impacted
+      
+      - id: db_latency
+        field: db_avg_ms
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.20
+        description: Database latency increased (disk-bound)
+    
+    evidence:
+      - id: grafana_disk_alert
+        source: grafana_alerts
+        pattern: "disk|io|storage|latency"
+        boost: 0.10
+        description: Disk-related Grafana alert
+    
+    root_cause:
+      summary: Disk I/O Saturation
+      explanation: >
+        Disk I/O is saturated, causing high latency for database and file operations.
+      common_causes:
+        - Heavy write workload
+        - Backup or batch jobs running
+        - Slow storage backend
+        - RAID rebuild or disk failure
+    
+    actions:
+      - priority: 1
+        action: Check disk metrics
+        details: Review IOPS and throughput per disk
+      - priority: 2
+        action: Identify heavy writers
+        details: Check which process is generating I/O
+
+  # RULE 11: Filesystem Exhaustion
+  - id: filesystem_exhaustion
+    name: Filesystem Space Exhaustion
+    severity: CRITICAL
+    enabled: true
+    category: infrastructure
+    
+    description: >
+      Filesystem is running out of space, risking application failure.
+    
+    conditions:
+      - id: disk_full
+        field: sys_filesystem_used_pct_avg
+        operator: ">"
+        threshold: 90.0
+        weight: 0.60
+        description: Disk usage exceeded 90%
+      
+      - id: error_spike
+        field: error_rate
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.40
+        description: Errors increasing (write failures)
+    
+    evidence:
+      - id: grafana_disk_alert
+        source: grafana_alerts
+        pattern: "disk|space|full|storage|capacity"
+        boost: 0.10
+        description: Disk space Grafana alert
+    
+    root_cause:
+      summary: Filesystem Space Exhaustion
+      explanation: >
+        Disk space is nearly exhausted, causing write failures and application errors.
+      common_causes:
+        - Log files growing unbounded
+        - Temporary files not cleaned up
+        - Database growth
+        - Backup files accumulating
+    
+    actions:
+      - priority: 1
+        action: Free up space immediately
+        details: Delete old logs, temp files, backups
+      - priority: 2
+        action: Identify space consumers
+        details: Run du -sh to find large directories
+
+  # RULE 12: Network Errors
+  - id: network_errors
+    name: Network Error Spike
+    severity: HIGH
+    enabled: true
+    category: infrastructure
+    
+    description: >
+      Network errors (in/out) are elevated, indicating connectivity issues.
+    
+    conditions:
+      - id: network_in_errors
+        field: sys_network_in_errors
+        operator: spike_ratio
+        threshold: 5.0
+        weight: 0.40
+        description: Inbound network errors spiked
+      
+      - id: network_out_errors
+        field: sys_network_out_errors
+        operator: spike_ratio
+        threshold: 5.0
+        weight: 0.35
+        description: Outbound network errors spiked
+      
+      - id: external_errors
+        field: external_error_rate
+        operator: ">"
+        threshold: 5.0
+        weight: 0.25
+        description: External call errors elevated
+    
+    root_cause:
+      summary: Network Error Spike
+      explanation: >
+        Network errors are elevated, indicating connectivity or configuration issues.
+      common_causes:
+        - Network interface issues
+        - MTU mismatch
+        - Firewall/security group changes
+        - Infrastructure maintenance
+    
+    actions:
+      - priority: 1
+        action: Check network interface status
+        details: Review interface errors and packet drops
+      - priority: 2
+        action: Contact network team
+        details: Investigate connectivity issues
+
+  # ================================================================
+  # PROCESS-LEVEL RULES (13-15)
+  # ================================================================
+
+  # RULE 13: File Descriptor Exhaustion
+  - id: fd_exhaustion
+    name: File Descriptor Exhaustion
+    severity: CRITICAL
+    enabled: true
+    category: process
+    
+    description: >
+      Process is approaching file descriptor limits.
+    
+    conditions:
+      - id: fd_high
+        field: proc_fd_usage_pct
+        operator: ">"
+        threshold: 80.0
+        weight: 0.50
+        description: FD usage exceeded 80% of limit
+      
+      - id: error_spike
+        field: error_rate
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.30
+        description: Errors increasing (socket/file failures)
+      
+      - id: external_errors
+        field: external_error_rate
+        operator: ">"
+        threshold: 5.0
+        weight: 0.20
+        description: External call failures (can't open sockets)
+    
+    evidence:
+      - id: grafana_fd_alert
+        source: grafana_alerts
+        pattern: "file|descriptor|socket|too many open"
+        boost: 0.10
+        description: FD-related Grafana alert
+    
+    root_cause:
+      summary: File Descriptor Exhaustion
+      explanation: >
+        Process is running out of file descriptors, preventing new connections.
+      common_causes:
+        - Too many open connections not closed
+        - Socket leaks
+        - FD limit set too low
+    
+    actions:
+      - priority: 1
+        action: Check open files/sockets
+        details: Run lsof to see open file descriptors
+      - priority: 2
+        action: Increase ulimit
+        details: Raise FD limit if needed
+
+  # RULE 14: Thread Exhaustion
+  - id: thread_exhaustion
+    name: Thread Pool Exhaustion
+    severity: HIGH
+    enabled: true
+    category: process
+    
+    description: >
+      Application thread count is abnormally high, indicating thread leaks or pool exhaustion.
+    
+    conditions:
+      - id: threads_high
+        field: proc_num_threads_max
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.50
+        description: Thread count spiked significantly
+      
+      - id: latency_spike
+        field: latency_avg_ms
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.30
+        description: Latency increased due to thread contention
+      
+      - id: cpu_high
+        field: sys_cpu_total_pct_avg
+        operator: ">"
+        threshold: 80.0
+        weight: 0.20
+        description: CPU elevated from context switching
+    
+    root_cause:
+      summary: Thread Pool Exhaustion
+      explanation: >
+        Too many threads are running, causing context switching overhead and latency.
+      common_causes:
+        - Thread pool configured too large
+        - Thread leaks (threads not terminated)
+        - Blocking operations holding threads
+    
+    actions:
+      - priority: 1
+        action: Check thread dump
+        details: Generate jstack/thread dump to see thread states
+      - priority: 2
+        action: Review thread pool config
+        details: Reduce max threads if oversized
+
+  # RULE 15: Zombie Process Accumulation
+  - id: zombie_processes
+    name: Zombie Process Accumulation
+    severity: MEDIUM
+    enabled: true
+    category: process
+    
+    description: >
+      Zombie processes are accumulating, indicating parent process issues.
+    
+    conditions:
+      - id: zombies_present
+        field: sys_process_zombie
+        operator: ">"
+        threshold: 5
+        weight: 0.60
+        description: More than 5 zombie processes
+      
+      - id: zombies_growing
+        field: sys_process_zombie
+        operator: spike_ratio
+        threshold: 2.0
+        weight: 0.40
+        description: Zombie count is growing
+    
+    root_cause:
+      summary: Zombie Process Accumulation
+      explanation: >
+        Zombie processes are accumulating because parent processes aren't reaping children.
+      common_causes:
+        - Parent process not handling SIGCHLD
+        - Parent process crashed but children continue
+        - Init system issues
+    
+    actions:
+      - priority: 1
+        action: Identify zombie parent
+        details: Use ps to find parent PIDs of zombies
+      - priority: 2
+        action: Restart parent process
+        details: Or fix signal handling code
+
+  # ================================================================
+  # SPECIAL RULES (16)
+  # ================================================================
+
+  # RULE 16: Alert-Only Detection (no metric anomalies)
+  - id: grafana_alert_only
+    name: Grafana Alert Without Metric Anomalies
+    severity: MEDIUM
+    enabled: true
+    category: special
+    
+    description: >
+      Grafana alerts fired but no corresponding metric anomalies detected.
+    
+    conditions:
+      - id: no_metric_anomalies
+        special: no_anomalies_detected
+        weight: 0.30
+        description: No anomalies detected in metrics
+      
+      - id: alerts_exist
+        source: grafana_alerts
+        operator: count_gte
+        threshold: 1
+        weight: 0.70
+        description: At least one Grafana alert fired
+    
+    evidence: []
+    
+    root_cause:
+      summary: Grafana Alert Without Metric Anomalies
+      explanation: >
+        Grafana alerts indicate an issue, but metrics don't show anomalies.
+        Could be threshold sensitivity difference or transient issue.
+      common_causes:
+        - Brief spike recovered quickly
+        - Alert threshold more sensitive
+        - Issue in dimension not captured
+    
+    actions:
+      - priority: 1
+        action: Review alert details
+        details: Check Grafana alert description and context
+      - priority: 2
+        action: Check alert history
+        details: Review if this alert fires frequently
+
+# ============================================================
+# PRECURSOR PATTERNS
+# ============================================================
+
+precursor_patterns:
+  - id: early_warning_db
+    description: Database-related alerts before main incident
+    alert_patterns:
+      - "slow.*query"
+      - "connection.*warning"
+      - "pool.*low"
+    boost: 0.05
+    insight: "Early database warnings were present before the incident"
+  
+  - id: early_warning_memory
+    description: Memory warnings before exhaustion
+    alert_patterns:
+      - "memory.*warning"
+      - "heap.*high"
+      - "gc.*time"
+    boost: 0.05
+    insight: "Memory pressure was building up before the incident"
+  
+  - id: early_warning_disk
+    description: Disk warnings before exhaustion
+    alert_patterns:
+      - "disk.*warning"
+      - "space.*low"
+      - "filesystem.*high"
+    boost: 0.05
+    insight: "Disk space issues were building up before the incident"
+  
+  - id: early_warning_external
+    description: External service degradation before failure
+    alert_patterns:
+      - "latency.*warning"
+      - "timeout.*warning"
+      - "degraded"
+    boost: 0.05
+    insight: "External service degradation was detected before failure"

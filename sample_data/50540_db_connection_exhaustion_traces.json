@@ -1,0 +1,4226 @@
+[
+  {
+    "timestamp": "2026-02-01T15:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 153.01906034786947,
+    "latency_p95_ms": 251.13870043865617,
+    "latency_max_ms": 494.4472739141039,
+    "latency_p99_ms": 381.927883368875,
+    "throughput_avg_ms": 100.09530626941387,
+    "throughput_p95_ms": 115.41289525809547,
+    "throughput_max_ms": 143.91949964150572,
+    "throughput_p99_ms": 135.12788213044544,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.497820351875872,
+    "external_call_count": 50,
+    "external_avg_ms": 81.17290173908914,
+    "external_p95_ms": 123.59165876465794,
+    "external_max_ms": 191.87876049297174,
+    "external_p99_ms": 184.86223528485036,
+    "external_error_count": 1,
+    "external_error_rate": 0.19440303532737854,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.014431738675736,
+    "db_p95_ms": 38.20250072908057,
+    "db_max_ms": 104.08274729438871,
+    "db_p99": 82.82449923962814,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T16:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 147.0275906001978,
+    "latency_p95_ms": 258.0998934750115,
+    "latency_max_ms": 504.2895202976408,
+    "latency_p99_ms": 405.70148706839353,
+    "throughput_avg_ms": 102.19562789270427,
+    "throughput_p95_ms": 117.96281489410967,
+    "throughput_max_ms": 151.4323900934284,
+    "throughput_p99_ms": 140.4568201431148,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5001226747697679,
+    "external_call_count": 50,
+    "external_avg_ms": 77.29744129843891,
+    "external_p95_ms": 117.22667327770695,
+    "external_max_ms": 207.0063885184795,
+    "external_p99_ms": 174.90519520914984,
+    "external_error_count": 1,
+    "external_error_rate": 0.20752392956607296,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.837085080688578,
+    "db_p95_ms": 39.109776168011905,
+    "db_max_ms": 104.56444455948532,
+    "db_p99": 76.0483132698221,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T16:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 147.49812814721108,
+    "latency_p95_ms": 260.0147707172311,
+    "latency_max_ms": 493.9244380397549,
+    "latency_p99_ms": 399.17284316635187,
+    "throughput_avg_ms": 98.96784357592988,
+    "throughput_p95_ms": 125.82503871216734,
+    "throughput_max_ms": 142.59021683753625,
+    "throughput_p99_ms": 137.9567937651357,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5106222849682291,
+    "external_call_count": 50,
+    "external_avg_ms": 76.39419420988538,
+    "external_p95_ms": 119.19701468890466,
+    "external_max_ms": 204.00804661605517,
+    "external_p99_ms": 171.11273699913863,
+    "external_error_count": 1,
+    "external_error_rate": 0.19270472309508807,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.422618829075034,
+    "db_p95_ms": 41.30905516889431,
+    "db_max_ms": 102.08692131874035,
+    "db_p99": 83.67206706325481,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T16:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 152.26422593096262,
+    "latency_p95_ms": 259.02301350169074,
+    "latency_max_ms": 523.15696185517,
+    "latency_p99_ms": 390.7582675379865,
+    "throughput_avg_ms": 98.710689645884,
+    "throughput_p95_ms": 121.56398349152822,
+    "throughput_max_ms": 144.383527958798,
+    "throughput_p99_ms": 135.65154465435126,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.478221334971135,
+    "external_call_count": 50,
+    "external_avg_ms": 83.6945341727095,
+    "external_p95_ms": 125.31837309164533,
+    "external_max_ms": 204.73809198654521,
+    "external_p99_ms": 178.09322888608813,
+    "external_error_count": 1,
+    "external_error_rate": 0.20992048212560374,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.440061114940846,
+    "db_p95_ms": 38.26063360416964,
+    "db_max_ms": 101.8081342800727,
+    "db_p99": 83.11740126652134,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T16:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 145.16590949363,
+    "latency_p95_ms": 261.5432545785414,
+    "latency_max_ms": 490.910803282132,
+    "latency_p99_ms": 409.3704211275724,
+    "throughput_avg_ms": 100.55866214489467,
+    "throughput_p95_ms": 123.87516642122661,
+    "throughput_max_ms": 147.55022046389578,
+    "throughput_p99_ms": 138.5198669522071,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5147394161449806,
+    "external_call_count": 50,
+    "external_avg_ms": 79.32093350502814,
+    "external_p95_ms": 121.02287949381848,
+    "external_max_ms": 195.1904303357824,
+    "external_p99_ms": 175.8995471611676,
+    "external_error_count": 1,
+    "external_error_rate": 0.19741826170636473,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.56559784213521,
+    "db_p95_ms": 40.63914688677475,
+    "db_max_ms": 96.75081013390665,
+    "db_p99": 78.67457087859162,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T17:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 149.2897962825695,
+    "latency_p95_ms": 243.20435977216854,
+    "latency_max_ms": 512.4574932039408,
+    "latency_p99_ms": 395.5866026988613,
+    "throughput_avg_ms": 100.45253175642426,
+    "throughput_p95_ms": 120.83583041310602,
+    "throughput_max_ms": 149.31046150746963,
+    "throughput_p99_ms": 141.12137146467938,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5237426008857643,
+    "external_call_count": 50,
+    "external_avg_ms": 78.12991859257222,
+    "external_p95_ms": 116.94712492595205,
+    "external_max_ms": 200.995115813881,
+    "external_p99_ms": 181.69283312093492,
+    "external_error_count": 1,
+    "external_error_rate": 0.2036903364282412,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.63347052177897,
+    "db_p95_ms": 39.66759893868965,
+    "db_max_ms": 96.16406944008985,
+    "db_p99": 82.80184814561247,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T17:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 142.9422177648741,
+    "latency_p95_ms": 243.68042376266519,
+    "latency_max_ms": 482.8841265076742,
+    "latency_p99_ms": 395.34967806770516,
+    "throughput_avg_ms": 96.29087604845635,
+    "throughput_p95_ms": 120.2479465737619,
+    "throughput_max_ms": 152.04649427608214,
+    "throughput_p99_ms": 134.6010471854176,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.48187505208408715,
+    "external_call_count": 50,
+    "external_avg_ms": 76.89968479951914,
+    "external_p95_ms": 120.9358747208253,
+    "external_max_ms": 190.86187327693415,
+    "external_p99_ms": 182.5274127767926,
+    "external_error_count": 1,
+    "external_error_rate": 0.19193397146590713,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.38210545599533,
+    "db_p95_ms": 39.50900181873795,
+    "db_max_ms": 101.81004711307102,
+    "db_p99": 79.72458345170773,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T17:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 144.3838595650401,
+    "latency_p95_ms": 239.84962538752015,
+    "latency_max_ms": 499.4484003135957,
+    "latency_p99_ms": 384.1832978557619,
+    "throughput_avg_ms": 100.82549150247213,
+    "throughput_p95_ms": 123.08838793246936,
+    "throughput_max_ms": 156.19465579639763,
+    "throughput_p99_ms": 140.6987858377355,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4972989893613247,
+    "external_call_count": 50,
+    "external_avg_ms": 80.39839928026531,
+    "external_p95_ms": 115.8106610526171,
+    "external_max_ms": 207.9299061693563,
+    "external_p99_ms": 188.71419986462217,
+    "external_error_count": 1,
+    "external_error_rate": 0.20100121057422646,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.64317068962994,
+    "db_p95_ms": 41.33580760027488,
+    "db_max_ms": 96.20830543279641,
+    "db_p99": 76.50879041455694,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T17:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 154.74081902070122,
+    "latency_p95_ms": 261.9058930828023,
+    "latency_max_ms": 485.3338281023622,
+    "latency_p99_ms": 403.29087162706827,
+    "throughput_avg_ms": 102.90124906339062,
+    "throughput_p95_ms": 118.87064962823216,
+    "throughput_max_ms": 145.77610242766593,
+    "throughput_p99_ms": 141.99731832713897,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5023272019248004,
+    "external_call_count": 50,
+    "external_avg_ms": 80.3640950993059,
+    "external_p95_ms": 116.3340336053103,
+    "external_max_ms": 206.23214594099443,
+    "external_p99_ms": 184.60483049123098,
+    "external_error_count": 1,
+    "external_error_rate": 0.19508271465747562,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.705675290419187,
+    "db_p95_ms": 40.50462003745534,
+    "db_max_ms": 100.8598116691926,
+    "db_p99": 79.7702408326582,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T18:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 150.51051222821187,
+    "latency_p95_ms": 255.3379265421357,
+    "latency_max_ms": 488.33245996091694,
+    "latency_p99_ms": 396.24387864252014,
+    "throughput_avg_ms": 100.68840819195847,
+    "throughput_p95_ms": 119.50289195212046,
+    "throughput_max_ms": 144.1200494817378,
+    "throughput_p99_ms": 140.46237909737204,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.47798929263305406,
+    "external_call_count": 50,
+    "external_avg_ms": 79.3370741041238,
+    "external_p95_ms": 117.77498272514248,
+    "external_max_ms": 191.70717627097395,
+    "external_p99_ms": 183.2037677863789,
+    "external_error_count": 1,
+    "external_error_rate": 0.19461037265087544,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.58361290271326,
+    "db_p95_ms": 41.12203519972468,
+    "db_max_ms": 104.14443302865666,
+    "db_p99": 81.17395945310348,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T18:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 144.78165804468355,
+    "latency_p95_ms": 259.827639460609,
+    "latency_max_ms": 495.2540687968498,
+    "latency_p99_ms": 412.3524440472535,
+    "throughput_avg_ms": 101.94582461218127,
+    "throughput_p95_ms": 118.92728864734521,
+    "throughput_max_ms": 148.84126389159107,
+    "throughput_p99_ms": 139.2664766019146,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.49175685884099546,
+    "external_call_count": 50,
+    "external_avg_ms": 77.03646317054417,
+    "external_p95_ms": 124.63346349084608,
+    "external_max_ms": 197.4311109599662,
+    "external_p99_ms": 183.51941803661674,
+    "external_error_count": 1,
+    "external_error_rate": 0.20382836625126038,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.218052816897973,
+    "db_p95_ms": 40.33537536369736,
+    "db_max_ms": 100.6535768853878,
+    "db_p99": 79.57315073752213,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T18:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 148.24373167483716,
+    "latency_p95_ms": 254.97327179177574,
+    "latency_max_ms": 514.3336364762513,
+    "latency_p99_ms": 392.99842922020963,
+    "throughput_avg_ms": 99.24333513634853,
+    "throughput_p95_ms": 121.87588688350792,
+    "throughput_max_ms": 155.95817961583597,
+    "throughput_p99_ms": 139.8132473644139,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5065846880944678,
+    "external_call_count": 50,
+    "external_avg_ms": 83.62544984664324,
+    "external_p95_ms": 120.69171603952272,
+    "external_max_ms": 192.94986510974766,
+    "external_p99_ms": 179.95985236634021,
+    "external_error_count": 1,
+    "external_error_rate": 0.20955332764547588,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.52228521969452,
+    "db_p95_ms": 39.61718748638506,
+    "db_max_ms": 104.65233415617783,
+    "db_p99": 79.45830978316896,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T18:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 145.04851646453676,
+    "latency_p95_ms": 245.37273318552502,
+    "latency_max_ms": 491.7453735001333,
+    "latency_p99_ms": 412.36931157893684,
+    "throughput_avg_ms": 98.14453276387651,
+    "throughput_p95_ms": 124.64745321844015,
+    "throughput_max_ms": 147.7852740518906,
+    "throughput_p99_ms": 144.1037390215284,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4868412171820652,
+    "external_call_count": 50,
+    "external_avg_ms": 78.36569043393844,
+    "external_p95_ms": 122.65746926613087,
+    "external_max_ms": 200.06807424377183,
+    "external_p99_ms": 188.75275181481942,
+    "external_error_count": 1,
+    "external_error_rate": 0.1954929097605732,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.406043137955727,
+    "db_p95_ms": 41.195428745926705,
+    "db_max_ms": 100.76290121374365,
+    "db_p99": 82.65194824107547,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T19:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 148.13424802173307,
+    "latency_p95_ms": 246.43767612574646,
+    "latency_max_ms": 494.8834793637758,
+    "latency_p99_ms": 396.7457314569179,
+    "throughput_avg_ms": 99.70942643950494,
+    "throughput_p95_ms": 125.58383439090505,
+    "throughput_max_ms": 157.47606287135494,
+    "throughput_p99_ms": 140.56285984703626,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.49854380025319894,
+    "external_call_count": 50,
+    "external_avg_ms": 78.63702280539314,
+    "external_p95_ms": 115.91363129282581,
+    "external_max_ms": 205.86493991970153,
+    "external_p99_ms": 186.9688995358357,
+    "external_error_count": 1,
+    "external_error_rate": 0.1981259279418695,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.694360488887014,
+    "db_p95_ms": 40.746204881459406,
+    "db_max_ms": 99.63001505076595,
+    "db_p99": 80.47156080317343,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T19:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 148.93803230597752,
+    "latency_p95_ms": 238.36097867682182,
+    "latency_max_ms": 482.08583167999643,
+    "latency_p99_ms": 419.0103766948839,
+    "throughput_avg_ms": 102.09396504808865,
+    "throughput_p95_ms": 123.4892601516017,
+    "throughput_max_ms": 147.46614176839682,
+    "throughput_p99_ms": 146.25161753473992,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5120464685380318,
+    "external_call_count": 50,
+    "external_avg_ms": 83.82240269069023,
+    "external_p95_ms": 114.23939529386647,
+    "external_max_ms": 208.15940380879277,
+    "external_p99_ms": 182.92351475650497,
+    "external_error_count": 1,
+    "external_error_rate": 0.1998497601676028,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.2635808528923,
+    "db_p95_ms": 39.09857641358148,
+    "db_max_ms": 96.87003519145821,
+    "db_p99": 82.89176254388778,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T19:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 143.62824146511466,
+    "latency_p95_ms": 253.257436512347,
+    "latency_max_ms": 505.5813243227195,
+    "latency_p99_ms": 415.29082920509734,
+    "throughput_avg_ms": 99.45664838596778,
+    "throughput_p95_ms": 115.46426191677729,
+    "throughput_max_ms": 153.21978022705204,
+    "throughput_p99_ms": 138.3579467117659,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.48169963018333295,
+    "external_call_count": 50,
+    "external_avg_ms": 78.78698241383273,
+    "external_p95_ms": 121.96917025886043,
+    "external_max_ms": 190.6310325751169,
+    "external_p99_ms": 183.60289627923186,
+    "external_error_count": 1,
+    "external_error_rate": 0.1989197655221645,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.411546010272072,
+    "db_p95_ms": 40.28561689657696,
+    "db_max_ms": 95.42245815933275,
+    "db_p99": 78.95560441935481,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T19:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 152.2358042278391,
+    "latency_p95_ms": 240.71532472791745,
+    "latency_max_ms": 508.86869952737413,
+    "latency_p99_ms": 412.25362054421896,
+    "throughput_avg_ms": 103.34477270241851,
+    "throughput_p95_ms": 114.7067325586762,
+    "throughput_max_ms": 145.57501959250476,
+    "throughput_p99_ms": 137.78698135440885,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.48260335534020465,
+    "external_call_count": 50,
+    "external_avg_ms": 83.24125485781052,
+    "external_p95_ms": 116.05269301609633,
+    "external_max_ms": 199.2158171427949,
+    "external_p99_ms": 172.40635799785463,
+    "external_error_count": 1,
+    "external_error_rate": 0.20130911575340746,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.72690827711936,
+    "db_p95_ms": 40.84307116832812,
+    "db_max_ms": 95.68186920289546,
+    "db_p99": 79.05165640749877,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T20:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 151.66825201826717,
+    "latency_p95_ms": 255.9975840842873,
+    "latency_max_ms": 480.85249053582504,
+    "latency_p99_ms": 410.1430264162639,
+    "throughput_avg_ms": 104.98794568985662,
+    "throughput_p95_ms": 119.70318826402,
+    "throughput_max_ms": 156.3657955382929,
+    "throughput_p99_ms": 134.68012801545052,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5196495550667455,
+    "external_call_count": 50,
+    "external_avg_ms": 82.32462923960267,
+    "external_p95_ms": 120.1669789098269,
+    "external_max_ms": 206.17914411600685,
+    "external_p99_ms": 180.13937914374063,
+    "external_error_count": 1,
+    "external_error_rate": 0.20251758433935887,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.293079874810243,
+    "db_p95_ms": 38.04952578383981,
+    "db_max_ms": 96.23461035742092,
+    "db_p99": 79.43966599826351,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T20:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 156.52905052556164,
+    "latency_p95_ms": 243.09806770886794,
+    "latency_max_ms": 478.3125875409896,
+    "latency_p99_ms": 401.8759085615459,
+    "throughput_avg_ms": 101.24492689755502,
+    "throughput_p95_ms": 118.36177401562276,
+    "throughput_max_ms": 155.51759435487702,
+    "throughput_p99_ms": 142.35305927853307,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4880989847275233,
+    "external_call_count": 50,
+    "external_avg_ms": 80.38295277359472,
+    "external_p95_ms": 118.18563706296666,
+    "external_max_ms": 194.5103989088859,
+    "external_p99_ms": 175.24917311337586,
+    "external_error_count": 1,
+    "external_error_rate": 0.1903372060226851,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.338392616775568,
+    "db_p95_ms": 40.880216512937764,
+    "db_max_ms": 100.75273503542283,
+    "db_p99": 76.5446539090741,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T20:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 146.54902964659775,
+    "latency_p95_ms": 243.7199223390116,
+    "latency_max_ms": 516.8732490135434,
+    "latency_p99_ms": 382.2036704338781,
+    "throughput_avg_ms": 101.52558802922931,
+    "throughput_p95_ms": 124.46918593251296,
+    "throughput_max_ms": 156.85806342859422,
+    "throughput_p99_ms": 137.5455249949235,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4769512582874609,
+    "external_call_count": 50,
+    "external_avg_ms": 83.52957207764868,
+    "external_p95_ms": 122.28639002349568,
+    "external_max_ms": 196.67522993710088,
+    "external_p99_ms": 178.29331072228868,
+    "external_error_count": 1,
+    "external_error_rate": 0.20607939391293142,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.179734565677357,
+    "db_p95_ms": 38.95073401390553,
+    "db_max_ms": 100.63069706729817,
+    "db_p99": 81.13502329735672,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T20:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 144.62924409768863,
+    "latency_p95_ms": 254.33378151698793,
+    "latency_max_ms": 486.6361868915738,
+    "latency_p99_ms": 410.7821836022694,
+    "throughput_avg_ms": 96.62471177855981,
+    "throughput_p95_ms": 118.55966712410363,
+    "throughput_max_ms": 152.01890092191692,
+    "throughput_p99_ms": 142.29561185451257,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.49259934480398926,
+    "external_call_count": 50,
+    "external_avg_ms": 82.12647445381349,
+    "external_p95_ms": 118.43427774279964,
+    "external_max_ms": 203.14839873386882,
+    "external_p99_ms": 184.4864661299363,
+    "external_error_count": 1,
+    "external_error_rate": 0.19667540571731862,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.115894521993287,
+    "db_p95_ms": 41.78951999804363,
+    "db_max_ms": 97.06900277118395,
+    "db_p99": 83.42608253639547,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T21:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 148.43571033210793,
+    "latency_p95_ms": 254.7064336037888,
+    "latency_max_ms": 494.78845196092453,
+    "latency_p99_ms": 410.2253792825552,
+    "throughput_avg_ms": 104.93249407063769,
+    "throughput_p95_ms": 114.99415683950473,
+    "throughput_max_ms": 145.80329741686114,
+    "throughput_p99_ms": 138.99192058351326,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.48366410520949654,
+    "external_call_count": 50,
+    "external_avg_ms": 77.04415593453658,
+    "external_p95_ms": 118.97926341577325,
+    "external_max_ms": 205.2766814258701,
+    "external_p99_ms": 182.49050854324295,
+    "external_error_count": 1,
+    "external_error_rate": 0.20904556234231586,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.96466580450363,
+    "db_p95_ms": 41.0527076212578,
+    "db_max_ms": 102.02800684150206,
+    "db_p99": 78.80222203356165,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T21:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 143.4342600729142,
+    "latency_p95_ms": 253.90136298204652,
+    "latency_max_ms": 516.3999234944592,
+    "latency_p99_ms": 382.9787963460854,
+    "throughput_avg_ms": 103.49886142875513,
+    "throughput_p95_ms": 115.76014818876251,
+    "throughput_max_ms": 149.55321511553217,
+    "throughput_p99_ms": 139.7278618812293,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5086324522607238,
+    "external_call_count": 50,
+    "external_avg_ms": 83.87871560162623,
+    "external_p95_ms": 116.47825878028554,
+    "external_max_ms": 199.2980933189726,
+    "external_p99_ms": 186.99040624766323,
+    "external_error_count": 1,
+    "external_error_rate": 0.1955501224776154,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.57332262285984,
+    "db_p95_ms": 40.21250251228147,
+    "db_max_ms": 96.98848582264208,
+    "db_p99": 81.15807642756728,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T21:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 144.46464618730732,
+    "latency_p95_ms": 247.4932069080424,
+    "latency_max_ms": 513.8433703377877,
+    "latency_p99_ms": 401.21399809360037,
+    "throughput_avg_ms": 97.22033852404607,
+    "throughput_p95_ms": 116.94520702435408,
+    "throughput_max_ms": 149.0889832014114,
+    "throughput_p99_ms": 143.96828285813942,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4941781665101366,
+    "external_call_count": 50,
+    "external_avg_ms": 78.29068272920118,
+    "external_p95_ms": 120.59236066762666,
+    "external_max_ms": 208.1435255432648,
+    "external_p99_ms": 174.28263341196936,
+    "external_error_count": 1,
+    "external_error_rate": 0.20589202518018204,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.26235584882241,
+    "db_p95_ms": 40.821549753923904,
+    "db_max_ms": 95.53753370713223,
+    "db_p99": 76.4092716174365,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T21:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 148.50506527115314,
+    "latency_p95_ms": 245.16852483265228,
+    "latency_max_ms": 480.4476443127965,
+    "latency_p99_ms": 409.0571259868411,
+    "throughput_avg_ms": 101.88984145488824,
+    "throughput_p95_ms": 117.90893050820165,
+    "throughput_max_ms": 149.24916257974866,
+    "throughput_p99_ms": 146.23785605958665,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4810218015019137,
+    "external_call_count": 50,
+    "external_avg_ms": 80.760935204806,
+    "external_p95_ms": 118.40724630939745,
+    "external_max_ms": 194.89377810071096,
+    "external_p99_ms": 177.97140866220752,
+    "external_error_count": 1,
+    "external_error_rate": 0.20619823112402638,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.208650315061583,
+    "db_p95_ms": 38.037732037454006,
+    "db_max_ms": 102.04332706141659,
+    "db_p99": 79.29064004624942,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T22:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 156.50872309419017,
+    "latency_p95_ms": 244.82090519339167,
+    "latency_max_ms": 503.38110773908005,
+    "latency_p99_ms": 404.3788221142787,
+    "throughput_avg_ms": 98.85790502061892,
+    "throughput_p95_ms": 123.12992644179825,
+    "throughput_max_ms": 145.38978824453545,
+    "throughput_p99_ms": 133.86017823879936,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5212110523802663,
+    "external_call_count": 50,
+    "external_avg_ms": 79.07454653053256,
+    "external_p95_ms": 118.0195745664097,
+    "external_max_ms": 200.07249869175308,
+    "external_p99_ms": 177.95009687425002,
+    "external_error_count": 1,
+    "external_error_rate": 0.19375148492734848,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.03414844042828,
+    "db_p95_ms": 39.27496851337036,
+    "db_max_ms": 100.5346775207726,
+    "db_p99": 83.96687068892875,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T22:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 151.87449117714996,
+    "latency_p95_ms": 241.55930965944077,
+    "latency_max_ms": 517.5946140227774,
+    "latency_p99_ms": 381.643178503597,
+    "throughput_avg_ms": 102.30813160833756,
+    "throughput_p95_ms": 125.745941586064,
+    "throughput_max_ms": 147.14538992144128,
+    "throughput_p99_ms": 140.14548770594251,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.50400541043953,
+    "external_call_count": 50,
+    "external_avg_ms": 83.68790836635007,
+    "external_p95_ms": 116.90636049542927,
+    "external_max_ms": 192.2779428585228,
+    "external_p99_ms": 184.79522749953983,
+    "external_error_count": 1,
+    "external_error_rate": 0.20855050123509078,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.318652495786864,
+    "db_p95_ms": 40.07188582433222,
+    "db_max_ms": 100.10481105329316,
+    "db_p99": 76.03392933969195,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T22:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 144.42975645345615,
+    "latency_p95_ms": 244.98825914261164,
+    "latency_max_ms": 504.20535904825505,
+    "latency_p99_ms": 403.0546339799217,
+    "throughput_avg_ms": 101.96825997886214,
+    "throughput_p95_ms": 115.6276553278555,
+    "throughput_max_ms": 156.60503595166088,
+    "throughput_p99_ms": 138.1984549241873,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4892172137223564,
+    "external_call_count": 50,
+    "external_avg_ms": 81.060054553388,
+    "external_p95_ms": 115.12947128193059,
+    "external_max_ms": 201.56814933841596,
+    "external_p99_ms": 185.89156423549284,
+    "external_error_count": 1,
+    "external_error_rate": 0.1902150039754652,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.656942399962638,
+    "db_p95_ms": 39.19935986384826,
+    "db_max_ms": 101.66793023681082,
+    "db_p99": 79.04713468258913,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T22:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 153.8238515719375,
+    "latency_p95_ms": 252.34600756446812,
+    "latency_max_ms": 481.60805704241136,
+    "latency_p99_ms": 402.270432003756,
+    "throughput_avg_ms": 103.25377344202913,
+    "throughput_p95_ms": 120.82826231692556,
+    "throughput_max_ms": 144.42764052762584,
+    "throughput_p99_ms": 140.89008725055265,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5185869757286986,
+    "external_call_count": 50,
+    "external_avg_ms": 81.15434196955638,
+    "external_p95_ms": 114.37232594135585,
+    "external_max_ms": 201.4434119171383,
+    "external_p99_ms": 183.97828414713192,
+    "external_error_count": 1,
+    "external_error_rate": 0.194205638377824,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.90530075853112,
+    "db_p95_ms": 38.35941236253939,
+    "db_max_ms": 95.88220140969827,
+    "db_p99": 77.0543518420976,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T23:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 147.8752859812843,
+    "latency_p95_ms": 257.8730254692572,
+    "latency_max_ms": 478.2376907585971,
+    "latency_p99_ms": 383.1120960810813,
+    "throughput_avg_ms": 102.657058457083,
+    "throughput_p95_ms": 118.4919515284487,
+    "throughput_max_ms": 153.2452513445748,
+    "throughput_p99_ms": 144.543360493105,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5133200416860048,
+    "external_call_count": 50,
+    "external_avg_ms": 82.0190215914895,
+    "external_p95_ms": 114.81522494609598,
+    "external_max_ms": 197.86889557862713,
+    "external_p99_ms": 186.4215798664386,
+    "external_error_count": 1,
+    "external_error_rate": 0.19543683613505697,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.406127362255503,
+    "db_p95_ms": 40.71366052582903,
+    "db_max_ms": 102.08899093946597,
+    "db_p99": 76.53389401520816,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T23:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 155.82682022867894,
+    "latency_p95_ms": 262.2491888910252,
+    "latency_max_ms": 500.1303216101873,
+    "latency_p99_ms": 407.84688530267886,
+    "throughput_avg_ms": 95.26214201077791,
+    "throughput_p95_ms": 114.57470268151319,
+    "throughput_max_ms": 146.3393201721719,
+    "throughput_p99_ms": 133.53994599588535,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5205131867230121,
+    "external_call_count": 50,
+    "external_avg_ms": 79.10682154789154,
+    "external_p95_ms": 125.65054024158944,
+    "external_max_ms": 207.2487410271079,
+    "external_p99_ms": 184.81010000338415,
+    "external_error_count": 1,
+    "external_error_rate": 0.20308039254098875,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.99778739940219,
+    "db_p95_ms": 39.71509805140854,
+    "db_max_ms": 96.5607328302906,
+    "db_p99": 79.63835543897466,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T23:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 153.65018731942047,
+    "latency_p95_ms": 252.5976110487946,
+    "latency_max_ms": 479.5227763126841,
+    "latency_p99_ms": 399.1046378663779,
+    "throughput_avg_ms": 101.07185559844166,
+    "throughput_p95_ms": 120.12984570974518,
+    "throughput_max_ms": 146.10953256688057,
+    "throughput_p99_ms": 139.48263141448646,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5184336287820263,
+    "external_call_count": 50,
+    "external_avg_ms": 77.37593005547117,
+    "external_p95_ms": 118.64901349105074,
+    "external_max_ms": 191.1547753767162,
+    "external_p99_ms": 175.2289154383976,
+    "external_error_count": 1,
+    "external_error_rate": 0.20124386507336,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.871071102284912,
+    "db_p95_ms": 39.56766788880153,
+    "db_max_ms": 100.50471953778322,
+    "db_p99": 83.58724099078125,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-01T23:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 144.43102117548707,
+    "latency_p95_ms": 257.8204186928366,
+    "latency_max_ms": 518.4903050950448,
+    "latency_p99_ms": 399.2212406630121,
+    "throughput_avg_ms": 102.72593376378201,
+    "throughput_p95_ms": 120.15376192803879,
+    "throughput_max_ms": 157.44924971006375,
+    "throughput_p99_ms": 143.07866989325814,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4969560725980867,
+    "external_call_count": 50,
+    "external_avg_ms": 80.76044847217084,
+    "external_p95_ms": 118.167933436268,
+    "external_max_ms": 198.24394594100545,
+    "external_p99_ms": 172.82303551877396,
+    "external_error_count": 1,
+    "external_error_rate": 0.19394317924685966,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.974684498580814,
+    "db_p95_ms": 41.941287466612124,
+    "db_max_ms": 103.78249209890411,
+    "db_p99": 81.22595864802852,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T00:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 153.04369151512552,
+    "latency_p95_ms": 245.03557757161445,
+    "latency_max_ms": 481.5617420422746,
+    "latency_p99_ms": 400.0004541496038,
+    "throughput_avg_ms": 102.89002357736707,
+    "throughput_p95_ms": 124.26548031016739,
+    "throughput_max_ms": 156.3261204403691,
+    "throughput_p99_ms": 134.35756956205128,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5081988399120209,
+    "external_call_count": 50,
+    "external_avg_ms": 83.75945623556348,
+    "external_p95_ms": 125.59045687505363,
+    "external_max_ms": 195.15753990137387,
+    "external_p99_ms": 175.67351494159402,
+    "external_error_count": 1,
+    "external_error_rate": 0.19602493357529976,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.4651252626281,
+    "db_p95_ms": 39.45615113067098,
+    "db_max_ms": 96.3119951820845,
+    "db_p99": 83.67657355958586,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T00:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 143.77483080618026,
+    "latency_p95_ms": 248.97160318269508,
+    "latency_max_ms": 520.8061870295953,
+    "latency_p99_ms": 415.4784682901967,
+    "throughput_avg_ms": 98.3603151814289,
+    "throughput_p95_ms": 117.81987207067723,
+    "throughput_max_ms": 151.2274000113055,
+    "throughput_p99_ms": 138.96493288913805,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5186040380825921,
+    "external_call_count": 50,
+    "external_avg_ms": 78.07133375395107,
+    "external_p95_ms": 116.83109076916875,
+    "external_max_ms": 208.2577218355838,
+    "external_p99_ms": 185.65746716168925,
+    "external_error_count": 1,
+    "external_error_rate": 0.20148397587910322,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.806241793244844,
+    "db_p95_ms": 38.598356018311456,
+    "db_max_ms": 100.99817954543214,
+    "db_p99": 81.17514459663272,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T00:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 152.17724848022576,
+    "latency_p95_ms": 255.68181358173285,
+    "latency_max_ms": 477.1647810837329,
+    "latency_p99_ms": 418.2693752889028,
+    "throughput_avg_ms": 103.88512724318137,
+    "throughput_p95_ms": 119.77179184133958,
+    "throughput_max_ms": 152.4610813596507,
+    "throughput_p99_ms": 142.91952696645228,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4800835348847457,
+    "external_call_count": 50,
+    "external_avg_ms": 80.52739335900732,
+    "external_p95_ms": 116.86762100705701,
+    "external_max_ms": 193.65565750719665,
+    "external_p99_ms": 187.2367824665706,
+    "external_error_count": 1,
+    "external_error_rate": 0.19999726578910418,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.808288037869616,
+    "db_p95_ms": 39.508326876770276,
+    "db_max_ms": 99.95473591472211,
+    "db_p99": 79.90953767551835,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T00:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 151.61931357105308,
+    "latency_p95_ms": 242.81019543734476,
+    "latency_max_ms": 510.1964799342179,
+    "latency_p99_ms": 411.95694920622054,
+    "throughput_avg_ms": 101.7997503376124,
+    "throughput_p95_ms": 114.15722560665343,
+    "throughput_max_ms": 147.39497445960637,
+    "throughput_p99_ms": 138.61589531128223,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5020513135205285,
+    "external_call_count": 50,
+    "external_avg_ms": 78.15032396502971,
+    "external_p95_ms": 125.48069661201053,
+    "external_max_ms": 209.9858746055403,
+    "external_p99_ms": 180.52394583256063,
+    "external_error_count": 1,
+    "external_error_rate": 0.2079836041270979,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.55416711627778,
+    "db_p95_ms": 40.015597207696544,
+    "db_max_ms": 104.43389314966021,
+    "db_p99": 76.34312040861263,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T01:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 155.5994003950452,
+    "latency_p95_ms": 243.11024795780813,
+    "latency_max_ms": 519.0915922089586,
+    "latency_p99_ms": 399.4617831636023,
+    "throughput_avg_ms": 103.85387531266596,
+    "throughput_p95_ms": 114.93835381754681,
+    "throughput_max_ms": 146.92345141927194,
+    "throughput_p99_ms": 146.33264231553505,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5104308357664858,
+    "external_call_count": 50,
+    "external_avg_ms": 81.71952706609122,
+    "external_p95_ms": 115.82979481475111,
+    "external_max_ms": 202.05690870578815,
+    "external_p99_ms": 180.90787165156794,
+    "external_error_count": 1,
+    "external_error_rate": 0.19589215539409502,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.135259988561938,
+    "db_p95_ms": 38.3018631103084,
+    "db_max_ms": 98.0568410274077,
+    "db_p99": 80.94414810228062,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T01:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 148.12311940389205,
+    "latency_p95_ms": 254.36420357529772,
+    "latency_max_ms": 487.82230704826185,
+    "latency_p99_ms": 388.5598459528719,
+    "throughput_avg_ms": 101.63772210123196,
+    "throughput_p95_ms": 118.73416069252985,
+    "throughput_max_ms": 157.47236856215278,
+    "throughput_p99_ms": 140.39916374298926,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4811715481126475,
+    "external_call_count": 50,
+    "external_avg_ms": 81.75741287397905,
+    "external_p95_ms": 117.16954811662472,
+    "external_max_ms": 192.02977681002508,
+    "external_p99_ms": 171.7017710097252,
+    "external_error_count": 1,
+    "external_error_rate": 0.1958636140406906,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.831012166820603,
+    "db_p95_ms": 39.24722601111681,
+    "db_max_ms": 98.30289316050397,
+    "db_p99": 83.08196895121495,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T01:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 148.28650547566033,
+    "latency_p95_ms": 238.69281545310227,
+    "latency_max_ms": 492.8046201899742,
+    "latency_p99_ms": 398.03679298620733,
+    "throughput_avg_ms": 100.36438990404623,
+    "throughput_p95_ms": 115.18372302865569,
+    "throughput_max_ms": 154.70102893104593,
+    "throughput_p99_ms": 143.75045771055613,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.49095541551000077,
+    "external_call_count": 50,
+    "external_avg_ms": 82.64190848745388,
+    "external_p95_ms": 123.34638948786241,
+    "external_max_ms": 195.29143259056943,
+    "external_p99_ms": 176.91417601436632,
+    "external_error_count": 1,
+    "external_error_rate": 0.19056949261997672,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.359895007345564,
+    "db_p95_ms": 38.89709270216594,
+    "db_max_ms": 99.14373437972766,
+    "db_p99": 76.64012692893021,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T01:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 143.44920832856013,
+    "latency_p95_ms": 241.83536818473956,
+    "latency_max_ms": 506.69599709094894,
+    "latency_p99_ms": 415.84836046334283,
+    "throughput_avg_ms": 96.08107844545529,
+    "throughput_p95_ms": 124.88057805114776,
+    "throughput_max_ms": 148.50429957320478,
+    "throughput_p99_ms": 140.1577591393639,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5120819162845573,
+    "external_call_count": 50,
+    "external_avg_ms": 83.00734720629016,
+    "external_p95_ms": 125.0807858555115,
+    "external_max_ms": 194.00672580653415,
+    "external_p99_ms": 182.71303618437113,
+    "external_error_count": 1,
+    "external_error_rate": 0.19824731777001023,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.055649893729203,
+    "db_p95_ms": 38.34166887468371,
+    "db_max_ms": 95.80634222734149,
+    "db_p99": 78.24016736280176,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T02:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 154.89917931094962,
+    "latency_p95_ms": 261.49149806898697,
+    "latency_max_ms": 498.56295038760175,
+    "latency_p99_ms": 417.1333179213701,
+    "throughput_avg_ms": 98.67046861484474,
+    "throughput_p95_ms": 114.9869295963741,
+    "throughput_max_ms": 156.00904234576072,
+    "throughput_p99_ms": 143.2775759994119,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4948391303175636,
+    "external_call_count": 50,
+    "external_avg_ms": 76.995044394784,
+    "external_p95_ms": 114.73900343507493,
+    "external_max_ms": 193.5848490220678,
+    "external_p99_ms": 186.39050712618246,
+    "external_error_count": 1,
+    "external_error_rate": 0.19930136349454486,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.015551252640208,
+    "db_p95_ms": 40.42993993215979,
+    "db_max_ms": 98.3996809594041,
+    "db_p99": 77.77898631620945,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T02:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 156.83879350945693,
+    "latency_p95_ms": 257.4508042459582,
+    "latency_max_ms": 480.10671023212615,
+    "latency_p99_ms": 413.4085635869495,
+    "throughput_avg_ms": 95.0236706515035,
+    "throughput_p95_ms": 125.6241811122639,
+    "throughput_max_ms": 147.36392794137538,
+    "throughput_p99_ms": 133.69259493399258,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4874618233201941,
+    "external_call_count": 50,
+    "external_avg_ms": 78.72782578420615,
+    "external_p95_ms": 117.29813560234409,
+    "external_max_ms": 195.5489837371808,
+    "external_p99_ms": 176.7635122463607,
+    "external_error_count": 1,
+    "external_error_rate": 0.20964280070291028,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.226779314577236,
+    "db_p95_ms": 41.297191585853604,
+    "db_max_ms": 104.51090700358456,
+    "db_p99": 76.5450283645091,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T02:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 153.10373404092147,
+    "latency_p95_ms": 260.7075802500275,
+    "latency_max_ms": 509.0321594438071,
+    "latency_p99_ms": 410.28967455011343,
+    "throughput_avg_ms": 103.49862836837633,
+    "throughput_p95_ms": 119.14731426813924,
+    "throughput_max_ms": 145.7820463970168,
+    "throughput_p99_ms": 146.0873113603744,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.48373184009247605,
+    "external_call_count": 50,
+    "external_avg_ms": 81.03778968840413,
+    "external_p95_ms": 114.02114586805966,
+    "external_max_ms": 203.12959002126897,
+    "external_p99_ms": 173.3960103241162,
+    "external_error_count": 1,
+    "external_error_rate": 0.1991955309757275,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.861297550754646,
+    "db_p95_ms": 38.90599931061815,
+    "db_max_ms": 104.34672080237996,
+    "db_p99": 79.08242276394293,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T02:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 144.6421992898712,
+    "latency_p95_ms": 238.23824483667732,
+    "latency_max_ms": 494.49192314150844,
+    "latency_p99_ms": 380.67440169537696,
+    "throughput_avg_ms": 104.83910812932471,
+    "throughput_p95_ms": 120.41476313290383,
+    "throughput_max_ms": 144.6449985433965,
+    "throughput_p99_ms": 139.0379146986704,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5178753919849889,
+    "external_call_count": 50,
+    "external_avg_ms": 81.06797710961703,
+    "external_p95_ms": 121.08375547321788,
+    "external_max_ms": 204.9680082863194,
+    "external_p99_ms": 188.5066516666324,
+    "external_error_count": 1,
+    "external_error_rate": 0.20461876703370108,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.34001921750385,
+    "db_p95_ms": 38.78186890059834,
+    "db_max_ms": 100.72146605272563,
+    "db_p99": 80.86979292986211,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T03:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 152.20898857836443,
+    "latency_p95_ms": 244.08008332362505,
+    "latency_max_ms": 487.8726126491544,
+    "latency_p99_ms": 418.0755661950532,
+    "throughput_avg_ms": 98.18827974307042,
+    "throughput_p95_ms": 119.09032703308007,
+    "throughput_max_ms": 154.6934649051628,
+    "throughput_p99_ms": 146.77900246859267,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.48416950982552676,
+    "external_call_count": 50,
+    "external_avg_ms": 76.02092338612843,
+    "external_p95_ms": 120.67598584061207,
+    "external_max_ms": 197.01372690924507,
+    "external_p99_ms": 179.46213552928214,
+    "external_error_count": 1,
+    "external_error_rate": 0.20527071493078394,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.534479814376514,
+    "db_p95_ms": 39.90799264646633,
+    "db_max_ms": 101.13137245609252,
+    "db_p99": 77.94423694777649,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T03:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 156.60164197095818,
+    "latency_p95_ms": 255.38789604428686,
+    "latency_max_ms": 487.7439697361539,
+    "latency_p99_ms": 380.59207884689596,
+    "throughput_avg_ms": 97.52128629244179,
+    "throughput_p95_ms": 118.4543522184114,
+    "throughput_max_ms": 150.77109558695858,
+    "throughput_p99_ms": 137.90939892884325,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4770282139525097,
+    "external_call_count": 50,
+    "external_avg_ms": 76.23093738539185,
+    "external_p95_ms": 122.45518238389853,
+    "external_max_ms": 198.8968445880524,
+    "external_p99_ms": 180.4429211845491,
+    "external_error_count": 1,
+    "external_error_rate": 0.19312827143376743,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.124539274986798,
+    "db_p95_ms": 40.907803022380726,
+    "db_max_ms": 104.62182181674693,
+    "db_p99": 77.61849088029983,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T03:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 147.5255527077497,
+    "latency_p95_ms": 260.40840764699414,
+    "latency_max_ms": 520.9469003047029,
+    "latency_p99_ms": 405.0646227454829,
+    "throughput_avg_ms": 103.59209278047278,
+    "throughput_p95_ms": 119.66469416547746,
+    "throughput_max_ms": 151.03505867991396,
+    "throughput_p99_ms": 138.53281575172608,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4889774939001294,
+    "external_call_count": 50,
+    "external_avg_ms": 82.63422784234339,
+    "external_p95_ms": 114.55006472732373,
+    "external_max_ms": 195.6812948773085,
+    "external_p99_ms": 183.58339545020144,
+    "external_error_count": 1,
+    "external_error_rate": 0.20607626257379144,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.268687797451037,
+    "db_p95_ms": 38.8465650699301,
+    "db_max_ms": 100.532497466778,
+    "db_p99": 80.43759569672851,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T03:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 151.2077310692249,
+    "latency_p95_ms": 261.4103757923332,
+    "latency_max_ms": 515.0355272324094,
+    "latency_p99_ms": 411.36997863931583,
+    "throughput_avg_ms": 101.36422437588071,
+    "throughput_p95_ms": 125.4341560093015,
+    "throughput_max_ms": 143.99095286569752,
+    "throughput_p99_ms": 133.27107825963677,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.505991671010913,
+    "external_call_count": 50,
+    "external_avg_ms": 79.89615185838159,
+    "external_p95_ms": 118.68034445276508,
+    "external_max_ms": 203.54737874971042,
+    "external_p99_ms": 187.5970520779353,
+    "external_error_count": 1,
+    "external_error_rate": 0.19443045320096553,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.716739462130448,
+    "db_p95_ms": 39.78430569612689,
+    "db_max_ms": 95.4935751657318,
+    "db_p99": 78.41768216839552,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T04:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 144.55195726888985,
+    "latency_p95_ms": 251.0665909415672,
+    "latency_max_ms": 515.6739638866111,
+    "latency_p99_ms": 414.15186742166605,
+    "throughput_avg_ms": 101.2625382058292,
+    "throughput_p95_ms": 119.69193398361872,
+    "throughput_max_ms": 147.79071424376852,
+    "throughput_p99_ms": 141.80440864583744,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4915858517361003,
+    "external_call_count": 50,
+    "external_avg_ms": 80.69553254733249,
+    "external_p95_ms": 125.4552187281768,
+    "external_max_ms": 198.28046317329907,
+    "external_p99_ms": 182.74787064138715,
+    "external_error_count": 1,
+    "external_error_rate": 0.19345682450968288,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.224581535798674,
+    "db_p95_ms": 39.0445817095936,
+    "db_max_ms": 96.07652328721426,
+    "db_p99": 82.07775012245143,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T04:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 149.80427586975532,
+    "latency_p95_ms": 241.0355162303361,
+    "latency_max_ms": 475.0620346250628,
+    "latency_p99_ms": 399.0891931449863,
+    "throughput_avg_ms": 98.01705895659217,
+    "throughput_p95_ms": 125.71922183119776,
+    "throughput_max_ms": 145.91790326429373,
+    "throughput_p99_ms": 133.06939687458447,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5042050648646833,
+    "external_call_count": 50,
+    "external_avg_ms": 78.49158461206528,
+    "external_p95_ms": 124.29761718153274,
+    "external_max_ms": 199.9597482785129,
+    "external_p99_ms": 171.26297997170403,
+    "external_error_count": 1,
+    "external_error_rate": 0.19508783047489042,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.501171631640634,
+    "db_p95_ms": 38.408599555099215,
+    "db_max_ms": 104.59156717185232,
+    "db_p99": 80.25931047161379,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T04:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 143.14878020049656,
+    "latency_p95_ms": 253.3662652296744,
+    "latency_max_ms": 481.00132734965723,
+    "latency_p99_ms": 401.97926725292365,
+    "throughput_avg_ms": 103.58505632944275,
+    "throughput_p95_ms": 119.19849445044251,
+    "throughput_max_ms": 148.84609627254977,
+    "throughput_p99_ms": 135.56217962090616,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4974790581179365,
+    "external_call_count": 50,
+    "external_avg_ms": 76.03191446056096,
+    "external_p95_ms": 117.08316772746419,
+    "external_max_ms": 209.25259680097673,
+    "external_p99_ms": 184.87112125617196,
+    "external_error_count": 1,
+    "external_error_rate": 0.19401771305222942,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.080073654977948,
+    "db_p95_ms": 38.08817308673663,
+    "db_max_ms": 98.5240778730392,
+    "db_p99": 83.53956354339684,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T04:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 155.72806591974597,
+    "latency_p95_ms": 247.40097371683004,
+    "latency_max_ms": 514.3068254104444,
+    "latency_p99_ms": 390.66250883371964,
+    "throughput_avg_ms": 100.08458836091899,
+    "throughput_p95_ms": 119.19616592820138,
+    "throughput_max_ms": 155.0155105258981,
+    "throughput_p99_ms": 136.4291097739713,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4855473086919643,
+    "external_call_count": 50,
+    "external_avg_ms": 82.33626661227349,
+    "external_p95_ms": 122.10909800904231,
+    "external_max_ms": 190.2748425261814,
+    "external_p99_ms": 171.88483021423312,
+    "external_error_count": 1,
+    "external_error_rate": 0.19137962692728516,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.001445871586753,
+    "db_p95_ms": 41.40049158187968,
+    "db_max_ms": 96.3900380021158,
+    "db_p99": 80.75504253787784,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T05:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 142.9684086205262,
+    "latency_p95_ms": 245.48381468869027,
+    "latency_max_ms": 482.83377590303854,
+    "latency_p99_ms": 418.0587594015222,
+    "throughput_avg_ms": 99.86690738499976,
+    "throughput_p95_ms": 123.32339526447616,
+    "throughput_max_ms": 153.68769853681437,
+    "throughput_p99_ms": 144.22360502094756,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.49525264426954213,
+    "external_call_count": 50,
+    "external_avg_ms": 82.6712830293149,
+    "external_p95_ms": 121.5850554579443,
+    "external_max_ms": 191.80679523113045,
+    "external_p99_ms": 180.48246742472614,
+    "external_error_count": 1,
+    "external_error_rate": 0.19973146126157515,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.489630558968006,
+    "db_p95_ms": 41.98104526958248,
+    "db_max_ms": 102.42110838904533,
+    "db_p99": 78.65042409784144,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T05:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 154.6201867672116,
+    "latency_p95_ms": 250.96741914836468,
+    "latency_max_ms": 509.59819583107424,
+    "latency_p99_ms": 387.87271131603524,
+    "throughput_avg_ms": 102.17800366892938,
+    "throughput_p95_ms": 124.74944036055801,
+    "throughput_max_ms": 146.91523916291277,
+    "throughput_p99_ms": 139.5336823119248,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4855197334442238,
+    "external_call_count": 50,
+    "external_avg_ms": 83.71124797165521,
+    "external_p95_ms": 122.174117669677,
+    "external_max_ms": 199.18568197855893,
+    "external_p99_ms": 188.71689050659694,
+    "external_error_count": 1,
+    "external_error_rate": 0.19344118116307027,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.13120140073917,
+    "db_p95_ms": 38.87956222725906,
+    "db_max_ms": 96.04423655677851,
+    "db_p99": 83.84428178494618,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T05:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 155.23728678007166,
+    "latency_p95_ms": 260.74686344508,
+    "latency_max_ms": 488.6822423765559,
+    "latency_p99_ms": 405.0697867464429,
+    "throughput_avg_ms": 96.1961412039291,
+    "throughput_p95_ms": 119.21945677160052,
+    "throughput_max_ms": 154.92238395118733,
+    "throughput_p99_ms": 140.1206389513628,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.49089406373318445,
+    "external_call_count": 50,
+    "external_avg_ms": 76.20627147150307,
+    "external_p95_ms": 125.44288235901676,
+    "external_max_ms": 206.87271929261385,
+    "external_p99_ms": 184.39198578232396,
+    "external_error_count": 1,
+    "external_error_rate": 0.1952903697269125,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.793960606909287,
+    "db_p95_ms": 41.56674549302068,
+    "db_max_ms": 101.06676425405183,
+    "db_p99": 80.35283083987156,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T05:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 152.69862932722762,
+    "latency_p95_ms": 250.59610478481787,
+    "latency_max_ms": 503.35381483819555,
+    "latency_p99_ms": 386.86213198825874,
+    "throughput_avg_ms": 95.93555868967573,
+    "throughput_p95_ms": 122.89567690688793,
+    "throughput_max_ms": 156.36786548686638,
+    "throughput_p99_ms": 144.21084050360892,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5220914017472974,
+    "external_call_count": 50,
+    "external_avg_ms": 82.12366714948494,
+    "external_p95_ms": 114.94237619843899,
+    "external_max_ms": 193.0734000551952,
+    "external_p99_ms": 175.649583203402,
+    "external_error_count": 1,
+    "external_error_rate": 0.20528841872270523,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.63447011183115,
+    "db_p95_ms": 40.77734508152069,
+    "db_max_ms": 100.89851100217699,
+    "db_p99": 79.6594585201837,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T06:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 149.94978896175036,
+    "latency_p95_ms": 249.20811373205237,
+    "latency_max_ms": 512.6366798452917,
+    "latency_p99_ms": 399.1796154336864,
+    "throughput_avg_ms": 99.67457900552223,
+    "throughput_p95_ms": 122.736360916446,
+    "throughput_max_ms": 155.4335793293324,
+    "throughput_p99_ms": 137.12421013743074,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4776440799370652,
+    "external_call_count": 50,
+    "external_avg_ms": 78.16359933577041,
+    "external_p95_ms": 117.18480895104192,
+    "external_max_ms": 199.88171792912402,
+    "external_p99_ms": 187.8852560973595,
+    "external_error_count": 1,
+    "external_error_rate": 0.20978905896111347,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.011551813520175,
+    "db_p95_ms": 38.972771403999346,
+    "db_max_ms": 102.28294423737849,
+    "db_p99": 79.20656045038288,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T06:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 149.2080019567411,
+    "latency_p95_ms": 238.63912953138023,
+    "latency_max_ms": 475.0208982146137,
+    "latency_p99_ms": 414.4893523203002,
+    "throughput_avg_ms": 99.1306065550379,
+    "throughput_p95_ms": 114.79797091169218,
+    "throughput_max_ms": 147.3395399119861,
+    "throughput_p99_ms": 133.4031860122431,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4760633010356165,
+    "external_call_count": 50,
+    "external_avg_ms": 82.46511445228992,
+    "external_p95_ms": 123.31771389529683,
+    "external_max_ms": 191.92188182888174,
+    "external_p99_ms": 171.90572769401194,
+    "external_error_count": 1,
+    "external_error_rate": 0.19867562978818698,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.931546899044598,
+    "db_p95_ms": 39.323613361967226,
+    "db_max_ms": 101.37989389555591,
+    "db_p99": 82.80471955746434,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T06:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 148.10597108615724,
+    "latency_p95_ms": 246.0889283338911,
+    "latency_max_ms": 516.5156789111305,
+    "latency_p99_ms": 406.17915941985376,
+    "throughput_avg_ms": 99.79487048136254,
+    "throughput_p95_ms": 122.50025238809111,
+    "throughput_max_ms": 149.79046687112438,
+    "throughput_p99_ms": 139.86442200051917,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4934215907934204,
+    "external_call_count": 50,
+    "external_avg_ms": 82.50999900592502,
+    "external_p95_ms": 119.7020485842401,
+    "external_max_ms": 201.5971536038883,
+    "external_p99_ms": 184.26599575359143,
+    "external_error_count": 1,
+    "external_error_rate": 0.19725120386420866,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.17766641364457,
+    "db_p95_ms": 39.55285009009796,
+    "db_max_ms": 100.05692418042412,
+    "db_p99": 83.45562044886552,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T06:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 154.19895263072596,
+    "latency_p95_ms": 257.848176954042,
+    "latency_max_ms": 489.8388222133053,
+    "latency_p99_ms": 400.9219095794017,
+    "throughput_avg_ms": 102.36169514534568,
+    "throughput_p95_ms": 119.98515730298608,
+    "throughput_max_ms": 152.80776052227145,
+    "throughput_p99_ms": 145.98327720140998,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5147522242500834,
+    "external_call_count": 50,
+    "external_avg_ms": 83.24040721589122,
+    "external_p95_ms": 117.045926789593,
+    "external_max_ms": 191.59713096889658,
+    "external_p99_ms": 187.7825718018791,
+    "external_error_count": 1,
+    "external_error_rate": 0.19500927196798878,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.735906632036976,
+    "db_p95_ms": 38.87745715208791,
+    "db_max_ms": 98.11283941817587,
+    "db_p99": 83.8923859124541,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T07:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 147.56094366637785,
+    "latency_p95_ms": 251.36602450433608,
+    "latency_max_ms": 490.91502350801323,
+    "latency_p99_ms": 399.475644491651,
+    "throughput_avg_ms": 101.98503959832084,
+    "throughput_p95_ms": 114.55970672094824,
+    "throughput_max_ms": 152.98672152051245,
+    "throughput_p99_ms": 138.16520717488652,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4768161063662368,
+    "external_call_count": 50,
+    "external_avg_ms": 78.24956143982456,
+    "external_p95_ms": 114.23172421778565,
+    "external_max_ms": 194.81617870287099,
+    "external_p99_ms": 182.82749724667528,
+    "external_error_count": 1,
+    "external_error_rate": 0.20438609148672843,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.702954859762524,
+    "db_p95_ms": 40.98703426204239,
+    "db_max_ms": 98.25084251159002,
+    "db_p99": 82.85794522149553,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T07:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 153.40908979190323,
+    "latency_p95_ms": 262.4806316943262,
+    "latency_max_ms": 478.7953258951985,
+    "latency_p99_ms": 405.8609913603203,
+    "throughput_avg_ms": 102.84248331205916,
+    "throughput_p95_ms": 114.32385537063301,
+    "throughput_max_ms": 142.67694947803142,
+    "throughput_p99_ms": 138.31668986746584,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4886273280108196,
+    "external_call_count": 50,
+    "external_avg_ms": 80.16008928286217,
+    "external_p95_ms": 125.91894760698334,
+    "external_max_ms": 194.2915610465604,
+    "external_p99_ms": 175.27060814359655,
+    "external_error_count": 1,
+    "external_error_rate": 0.20735253443298945,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.071627447791258,
+    "db_p95_ms": 40.4145329892821,
+    "db_max_ms": 96.38687227563423,
+    "db_p99": 81.72286346129033,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T07:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 146.79414732830656,
+    "latency_p95_ms": 250.25732255132195,
+    "latency_max_ms": 481.1637340714162,
+    "latency_p99_ms": 388.6903996214164,
+    "throughput_avg_ms": 100.0540558710831,
+    "throughput_p95_ms": 125.93544900477347,
+    "throughput_max_ms": 150.19417177109457,
+    "throughput_p99_ms": 133.81645842506163,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4899129297839091,
+    "external_call_count": 50,
+    "external_avg_ms": 79.12869397131433,
+    "external_p95_ms": 114.92537621272234,
+    "external_max_ms": 195.38615050190538,
+    "external_p99_ms": 172.40299154588612,
+    "external_error_count": 1,
+    "external_error_rate": 0.19413623704989236,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.492723378196935,
+    "db_p95_ms": 39.47135058212657,
+    "db_max_ms": 99.0591027432997,
+    "db_p99": 76.61986341714866,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T07:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 142.59673780584262,
+    "latency_p95_ms": 250.8929005053041,
+    "latency_max_ms": 497.22321534974606,
+    "latency_p99_ms": 398.35154173461166,
+    "throughput_avg_ms": 103.66498211836495,
+    "throughput_p95_ms": 118.28098042876347,
+    "throughput_max_ms": 153.97349533023544,
+    "throughput_p99_ms": 140.1179325575412,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.49444184108084666,
+    "external_call_count": 50,
+    "external_avg_ms": 76.09178424179416,
+    "external_p95_ms": 125.29091070884928,
+    "external_max_ms": 190.62268040637508,
+    "external_p99_ms": 184.92594367941024,
+    "external_error_count": 1,
+    "external_error_rate": 0.20789001180802608,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.13936640140315,
+    "db_p95_ms": 40.78162208679431,
+    "db_max_ms": 98.53161090823878,
+    "db_p99": 82.2141428969554,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T08:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 153.6672646600834,
+    "latency_p95_ms": 248.58972016665226,
+    "latency_max_ms": 486.8782441821636,
+    "latency_p99_ms": 403.4739828892157,
+    "throughput_avg_ms": 98.46798856364339,
+    "throughput_p95_ms": 114.30406201307301,
+    "throughput_max_ms": 147.0551230325162,
+    "throughput_p99_ms": 134.20589451665313,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5147076824612427,
+    "external_call_count": 50,
+    "external_avg_ms": 77.67995364606266,
+    "external_p95_ms": 125.92083848281634,
+    "external_max_ms": 199.3067026583352,
+    "external_p99_ms": 175.73721281509532,
+    "external_error_count": 1,
+    "external_error_rate": 0.20371801235730827,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.863871296566224,
+    "db_p95_ms": 38.21169081148037,
+    "db_max_ms": 96.07945754707046,
+    "db_p99": 82.78446440998516,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T08:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 154.2867993324202,
+    "latency_p95_ms": 242.88344676389352,
+    "latency_max_ms": 524.347954029858,
+    "latency_p99_ms": 384.99181468814595,
+    "throughput_avg_ms": 103.34657301270384,
+    "throughput_p95_ms": 116.08849084098547,
+    "throughput_max_ms": 143.1196116356993,
+    "throughput_p99_ms": 137.8124352832749,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.483778043194372,
+    "external_call_count": 50,
+    "external_avg_ms": 82.56575637631619,
+    "external_p95_ms": 121.95566018963231,
+    "external_max_ms": 197.71778762377065,
+    "external_p99_ms": 173.24946851093492,
+    "external_error_count": 1,
+    "external_error_rate": 0.19360770929860496,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.504734223850967,
+    "db_p95_ms": 39.39602336635366,
+    "db_max_ms": 97.91404440389005,
+    "db_p99": 79.80842064888536,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T08:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 145.77369032356972,
+    "latency_p95_ms": 242.4495664233838,
+    "latency_max_ms": 492.51025003381346,
+    "latency_p99_ms": 419.2270414106496,
+    "throughput_avg_ms": 96.63463878049231,
+    "throughput_p95_ms": 118.6527624131803,
+    "throughput_max_ms": 156.05045332970084,
+    "throughput_p99_ms": 145.42541577450817,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4988859814424174,
+    "external_call_count": 50,
+    "external_avg_ms": 80.7945965128844,
+    "external_p95_ms": 121.23499787135816,
+    "external_max_ms": 201.7261290267498,
+    "external_p99_ms": 183.4695221394278,
+    "external_error_count": 1,
+    "external_error_rate": 0.19146118853901106,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.146296224229996,
+    "db_p95_ms": 40.61720320116348,
+    "db_max_ms": 100.66026166929247,
+    "db_p99": 83.69937215960371,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T08:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 156.311782759064,
+    "latency_p95_ms": 260.4508446145891,
+    "latency_max_ms": 483.36183641542567,
+    "latency_p99_ms": 395.59304461563715,
+    "throughput_avg_ms": 99.7525360926017,
+    "throughput_p95_ms": 116.51895794627171,
+    "throughput_max_ms": 153.8221801988796,
+    "throughput_p99_ms": 142.9876799484732,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.4885556994113724,
+    "external_call_count": 50,
+    "external_avg_ms": 76.37868920012473,
+    "external_p95_ms": 124.74763882268545,
+    "external_max_ms": 207.94723316730676,
+    "external_p99_ms": 187.9640634866773,
+    "external_error_count": 1,
+    "external_error_rate": 0.20465671621910456,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.09962621487822,
+    "db_p95_ms": 39.41714260680028,
+    "db_max_ms": 103.13071069695768,
+    "db_p99": 80.49635193251817,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T09:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 143.0296711905435,
+    "latency_p95_ms": 259.630402910819,
+    "latency_max_ms": 510.0929810465338,
+    "latency_p99_ms": 411.18684166328813,
+    "throughput_avg_ms": 97.62656751918213,
+    "throughput_p95_ms": 116.80492363489444,
+    "throughput_max_ms": 144.70807815515502,
+    "throughput_p99_ms": 144.8080452470531,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5082637541012461,
+    "external_call_count": 50,
+    "external_avg_ms": 76.19649402840204,
+    "external_p95_ms": 117.43813735389323,
+    "external_max_ms": 201.1993032561096,
+    "external_p99_ms": 173.54047563832347,
+    "external_error_count": 1,
+    "external_error_rate": 0.20807290051526978,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.508672907829023,
+    "db_p95_ms": 41.34997679009147,
+    "db_max_ms": 103.31739700722078,
+    "db_p99": 82.07408222374784,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T09:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 152.00950315743177,
+    "latency_p95_ms": 255.98359130892328,
+    "latency_max_ms": 487.35286714034345,
+    "latency_p99_ms": 391.8765727212847,
+    "throughput_avg_ms": 95.89666012118914,
+    "throughput_p95_ms": 124.48620006080243,
+    "throughput_max_ms": 153.51332030991912,
+    "throughput_p99_ms": 139.72019854501838,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.524495839954501,
+    "external_call_count": 50,
+    "external_avg_ms": 78.53299144944798,
+    "external_p95_ms": 124.34582516240827,
+    "external_max_ms": 199.37693660370553,
+    "external_p99_ms": 176.38284338860217,
+    "external_error_count": 1,
+    "external_error_rate": 0.19131762043194747,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.850586848998645,
+    "db_p95_ms": 39.33338954248923,
+    "db_max_ms": 103.93167102313672,
+    "db_p99": 78.82707695698612,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T09:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 150.76008440337498,
+    "latency_p95_ms": 255.00196865175218,
+    "latency_max_ms": 499.35152209728847,
+    "latency_p99_ms": 413.73699331519765,
+    "throughput_avg_ms": 98.68874269608425,
+    "throughput_p95_ms": 118.66028934045983,
+    "throughput_max_ms": 147.39032317635707,
+    "throughput_p99_ms": 137.85903166952676,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.48974916308399,
+    "external_call_count": 50,
+    "external_avg_ms": 77.63228648857798,
+    "external_p95_ms": 121.10791008102255,
+    "external_max_ms": 208.56832407508833,
+    "external_p99_ms": 172.6435721974773,
+    "external_error_count": 1,
+    "external_error_rate": 0.19013887691575865,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.295214002180998,
+    "db_p95_ms": 40.18104166494641,
+    "db_max_ms": 102.35329356710288,
+    "db_p99": 81.12456164903293,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T09:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 143.42466335476368,
+    "latency_p95_ms": 247.53785569044348,
+    "latency_max_ms": 520.7902190378529,
+    "latency_p99_ms": 386.4195176890519,
+    "throughput_avg_ms": 98.2173800485476,
+    "throughput_p95_ms": 120.62159193233943,
+    "throughput_max_ms": 157.4441841872908,
+    "throughput_p99_ms": 136.56719424073196,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5100328516281925,
+    "external_call_count": 50,
+    "external_avg_ms": 83.00365004266777,
+    "external_p95_ms": 119.98195096853951,
+    "external_max_ms": 209.98979471050322,
+    "external_p99_ms": 173.47402777131117,
+    "external_error_count": 1,
+    "external_error_rate": 0.20261912011343763,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.197878107190625,
+    "db_p95_ms": 40.239714042560244,
+    "db_max_ms": 102.56066728601247,
+    "db_p99": 81.89505123838072,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T10:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 147.19601866113513,
+    "latency_p95_ms": 252.65744681805725,
+    "latency_max_ms": 505.07020116278966,
+    "latency_p99_ms": 399.57675022638995,
+    "throughput_avg_ms": 97.90088495920327,
+    "throughput_p95_ms": 124.08997725564204,
+    "throughput_max_ms": 152.02612221451992,
+    "throughput_p99_ms": 146.42708585507293,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.505217144940856,
+    "external_call_count": 50,
+    "external_avg_ms": 81.15658664872798,
+    "external_p95_ms": 122.85610877303144,
+    "external_max_ms": 195.23590305845337,
+    "external_p99_ms": 171.41774075060323,
+    "external_error_count": 1,
+    "external_error_rate": 0.2086507949503701,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.159258231115594,
+    "db_p95_ms": 38.53422818915517,
+    "db_max_ms": 98.75747022411144,
+    "db_p99": 79.47121594634822,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T10:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 156.6912087462731,
+    "latency_p95_ms": 255.16691942809112,
+    "latency_max_ms": 507.1415221462964,
+    "latency_p99_ms": 388.1108935989038,
+    "throughput_avg_ms": 104.85980482566231,
+    "throughput_p95_ms": 118.93347254747006,
+    "throughput_max_ms": 143.7712888825629,
+    "throughput_p99_ms": 141.89794970370164,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5245404411046977,
+    "external_call_count": 50,
+    "external_avg_ms": 80.05122415485107,
+    "external_p95_ms": 124.04569124401361,
+    "external_max_ms": 193.39647351035876,
+    "external_p99_ms": 186.11073737286583,
+    "external_error_count": 1,
+    "external_error_rate": 0.20853085203290497,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.66609491031909,
+    "db_p95_ms": 39.65059253704841,
+    "db_max_ms": 101.73325830904001,
+    "db_p99": 82.12774238286089,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T10:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 147.9096590790249,
+    "latency_p95_ms": 259.91306153334574,
+    "latency_max_ms": 515.9310254570136,
+    "latency_p99_ms": 382.68446135279225,
+    "throughput_avg_ms": 98.92504563639403,
+    "throughput_p95_ms": 120.46349090958833,
+    "throughput_max_ms": 150.66748553311066,
+    "throughput_p99_ms": 145.6494123573175,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.48280794534192367,
+    "external_call_count": 50,
+    "external_avg_ms": 77.05916328171128,
+    "external_p95_ms": 124.58592024003298,
+    "external_max_ms": 196.75444539436788,
+    "external_p99_ms": 178.11295390749424,
+    "external_error_count": 1,
+    "external_error_rate": 0.20671139019096338,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.161311827056053,
+    "db_p95_ms": 38.05033738609051,
+    "db_max_ms": 102.40686267425608,
+    "db_p99": 77.97592516786355,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T10:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 538.7656783327778,
+    "latency_p95_ms": 859.0572395810228,
+    "latency_max_ms": 1744.3609237721546,
+    "latency_p99_ms": 1370.758986699422,
+    "throughput_avg_ms": 49.12265559362532,
+    "throughput_p95_ms": 61.12528604669449,
+    "throughput_max_ms": 74.59369256059296,
+    "throughput_p99_ms": 72.12081832716832,
+    "total_transactions": 200,
+    "error_count": 30,
+    "error_rate": 7.2990343017106065,
+    "external_call_count": 50,
+    "external_avg_ms": 80.17625119534385,
+    "external_p95_ms": 122.17735095677554,
+    "external_max_ms": 208.28594430518214,
+    "external_p99_ms": 187.8961004669924,
+    "external_error_count": 1,
+    "external_error_rate": 0.2049085380411161,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 163.83707386443677,
+    "db_p95_ms": 319.53972990701055,
+    "db_max_ms": 794.0721706792219,
+    "db_p99": 626.8547521757532,
+    "db_error_count": 10,
+    "db_error_rate": 14.66018011029733,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T11:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 538.8332041824515,
+    "latency_p95_ms": 908.1260643481972,
+    "latency_max_ms": 1794.727537626141,
+    "latency_p99_ms": 1495.3932003942882,
+    "throughput_avg_ms": 49.951302299885725,
+    "throughput_p95_ms": 57.84336719320627,
+    "throughput_max_ms": 72.30895310748261,
+    "throughput_p99_ms": 71.77551842468615,
+    "total_transactions": 200,
+    "error_count": 30,
+    "error_rate": 7.935418749022559,
+    "external_call_count": 50,
+    "external_avg_ms": 80.24796471806911,
+    "external_p95_ms": 117.60443434955533,
+    "external_max_ms": 192.5890117562086,
+    "external_p99_ms": 186.57976278648758,
+    "external_error_count": 1,
+    "external_error_rate": 0.1922064222520596,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 157.45090333742522,
+    "db_p95_ms": 316.5704469211805,
+    "db_max_ms": 776.2063357292777,
+    "db_p99": 622.7087334752739,
+    "db_error_count": 10,
+    "db_error_rate": 15.271466561681486,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T11:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 560.9639619439889,
+    "latency_p95_ms": 876.5117351177827,
+    "latency_max_ms": 1830.568015848319,
+    "latency_p99_ms": 1446.1233962811652,
+    "throughput_avg_ms": 48.879722697148495,
+    "throughput_p95_ms": 59.19938149477468,
+    "throughput_max_ms": 73.9907817073166,
+    "throughput_p99_ms": 67.5329451403305,
+    "total_transactions": 200,
+    "error_count": 31,
+    "error_rate": 7.7378326864125615,
+    "external_call_count": 50,
+    "external_avg_ms": 83.97111493206928,
+    "external_p95_ms": 124.8133333093328,
+    "external_max_ms": 196.59109234315108,
+    "external_p99_ms": 179.0927681280007,
+    "external_error_count": 1,
+    "external_error_rate": 0.20334907968850013,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 170.33504012577293,
+    "db_p95_ms": 320.86741039823903,
+    "db_max_ms": 867.8362329402481,
+    "db_p99": 668.9422490773239,
+    "db_error_count": 10,
+    "db_error_rate": 15.179004392093695,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T11:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 542.14831723254,
+    "latency_p95_ms": 915.1971740267594,
+    "latency_max_ms": 1882.4409094794491,
+    "latency_p99_ms": 1538.177707637586,
+    "throughput_avg_ms": 49.517106568902406,
+    "throughput_p95_ms": 62.52707351369847,
+    "throughput_max_ms": 71.41615593811665,
+    "throughput_p99_ms": 73.36879636168501,
+    "total_transactions": 200,
+    "error_count": 31,
+    "error_rate": 7.873450356516715,
+    "external_call_count": 50,
+    "external_avg_ms": 80.13974711725086,
+    "external_p95_ms": 122.11579461612263,
+    "external_max_ms": 195.65126384560048,
+    "external_p99_ms": 178.6372611878474,
+    "external_error_count": 1,
+    "external_error_rate": 0.20865813502241295,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 171.47606110035204,
+    "db_p95_ms": 351.187336790138,
+    "db_max_ms": 866.5047408427397,
+    "db_p99": 673.7025472681629,
+    "db_error_count": 10,
+    "db_error_rate": 14.544848348419942,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T11:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 554.8566288842478,
+    "latency_p95_ms": 968.7457929507448,
+    "latency_max_ms": 1806.819989169051,
+    "latency_p99_ms": 1579.9967340751923,
+    "throughput_avg_ms": 50.372490092461355,
+    "throughput_p95_ms": 59.83703709239512,
+    "throughput_max_ms": 71.84397352934488,
+    "throughput_p99_ms": 69.32129137416567,
+    "total_transactions": 200,
+    "error_count": 32,
+    "error_rate": 7.95397441096097,
+    "external_call_count": 50,
+    "external_avg_ms": 83.62594618527028,
+    "external_p95_ms": 125.78029729408217,
+    "external_max_ms": 199.16820959378586,
+    "external_p99_ms": 181.93939427164565,
+    "external_error_count": 1,
+    "external_error_rate": 0.19908795129277734,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 180.5490040459952,
+    "db_p95_ms": 350.91856316985024,
+    "db_max_ms": 889.0892478911774,
+    "db_p99": 669.4023457994392,
+    "db_error_count": 10,
+    "db_error_rate": 15.745963751203933,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T12:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 549.084801455216,
+    "latency_p95_ms": 940.7734771276419,
+    "latency_max_ms": 1872.0135061770072,
+    "latency_p99_ms": 1591.5543436456653,
+    "throughput_avg_ms": 48.12164819042171,
+    "throughput_p95_ms": 61.69703150566246,
+    "throughput_max_ms": 77.31173890990893,
+    "throughput_p99_ms": 73.05869644452173,
+    "total_transactions": 200,
+    "error_count": 33,
+    "error_rate": 8.391068136029368,
+    "external_call_count": 50,
+    "external_avg_ms": 79.8048908654323,
+    "external_p95_ms": 121.63059631389974,
+    "external_max_ms": 202.04528244122946,
+    "external_p99_ms": 185.8589850161012,
+    "external_error_count": 1,
+    "external_error_rate": 0.208332551150635,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 183.08306585874016,
+    "db_p95_ms": 352.25748087851963,
+    "db_max_ms": 914.832400937662,
+    "db_p99": 729.7058727950828,
+    "db_error_count": 10,
+    "db_error_rate": 14.805000421039992,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T12:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 611.6878351880337,
+    "latency_p95_ms": 1005.8804561520989,
+    "latency_max_ms": 2006.9263538008984,
+    "latency_p99_ms": 1541.009282533102,
+    "throughput_avg_ms": 48.25058810101865,
+    "throughput_p95_ms": 62.649404801916155,
+    "throughput_max_ms": 73.9928154615593,
+    "throughput_p99_ms": 71.79138852484449,
+    "total_transactions": 200,
+    "error_count": 33,
+    "error_rate": 8.306066894790849,
+    "external_call_count": 50,
+    "external_avg_ms": 76.73325259078015,
+    "external_p95_ms": 115.61559966170822,
+    "external_max_ms": 200.43790813647752,
+    "external_p99_ms": 174.04249186860875,
+    "external_error_count": 1,
+    "external_error_rate": 0.19599851326373818,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 176.02130992177055,
+    "db_p95_ms": 365.7124927613096,
+    "db_max_ms": 922.8792898195645,
+    "db_p99": 747.7981741168377,
+    "db_error_count": 10,
+    "db_error_rate": 14.950637454756258,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T12:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 624.7413521399765,
+    "latency_p95_ms": 1031.9763311358265,
+    "latency_max_ms": 1998.794359869574,
+    "latency_p99_ms": 1607.6543548221941,
+    "throughput_avg_ms": 52.20554057815603,
+    "throughput_p95_ms": 61.27947324035184,
+    "throughput_max_ms": 73.03329191502712,
+    "throughput_p99_ms": 68.30486074873424,
+    "total_transactions": 200,
+    "error_count": 34,
+    "error_rate": 8.641095899075445,
+    "external_call_count": 50,
+    "external_avg_ms": 82.40906694765673,
+    "external_p95_ms": 119.86649257877131,
+    "external_max_ms": 191.66415004504807,
+    "external_p99_ms": 180.9794217494129,
+    "external_error_count": 1,
+    "external_error_rate": 0.20492838516274064,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 181.1838415206413,
+    "db_p95_ms": 350.9721142739725,
+    "db_max_ms": 926.371624275654,
+    "db_p99": 697.0515442384901,
+    "db_error_count": 10,
+    "db_error_rate": 14.370599398213773,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T12:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 610.1442361907967,
+    "latency_p95_ms": 1026.9460699749154,
+    "latency_max_ms": 1968.302125554266,
+    "latency_p99_ms": 1658.6122982013405,
+    "throughput_avg_ms": 49.69314527129831,
+    "throughput_p95_ms": 60.39149459810333,
+    "throughput_max_ms": 77.64217428661156,
+    "throughput_p99_ms": 67.302642728202,
+    "total_transactions": 200,
+    "error_count": 34,
+    "error_rate": 8.308858111478541,
+    "external_call_count": 50,
+    "external_avg_ms": 82.46549575810896,
+    "external_p95_ms": 120.96894022693905,
+    "external_max_ms": 202.48594846564183,
+    "external_p99_ms": 173.36657651341037,
+    "external_error_count": 1,
+    "external_error_rate": 0.19738300177522972,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 191.50136319339717,
+    "db_p95_ms": 364.8715028602197,
+    "db_max_ms": 882.150258990996,
+    "db_p99": 759.2194811726428,
+    "db_error_count": 10,
+    "db_error_rate": 15.13066336216696,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T13:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 593.7655495063344,
+    "latency_p95_ms": 981.7628708193091,
+    "latency_max_ms": 2105.5074626516603,
+    "latency_p99_ms": 1589.6974407645662,
+    "throughput_avg_ms": 51.46023597694681,
+    "throughput_p95_ms": 62.65637267283237,
+    "throughput_max_ms": 73.33633513230347,
+    "throughput_p99_ms": 68.37015455509618,
+    "total_transactions": 200,
+    "error_count": 35,
+    "error_rate": 8.596017460659583,
+    "external_call_count": 50,
+    "external_avg_ms": 83.66345993674231,
+    "external_p95_ms": 114.67909853686649,
+    "external_max_ms": 208.0141210682024,
+    "external_p99_ms": 178.10094179199243,
+    "external_error_count": 1,
+    "external_error_rate": 0.1950623042367263,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 195.35316557552352,
+    "db_p95_ms": 393.6128082343077,
+    "db_max_ms": 923.66647198437,
+    "db_p99": 786.4492418689637,
+    "db_error_count": 10,
+    "db_error_rate": 15.60225247755109,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T13:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 606.6142025267981,
+    "latency_p95_ms": 1011.0214230107131,
+    "latency_max_ms": 2051.4814923455533,
+    "latency_p99_ms": 1683.996394187385,
+    "throughput_avg_ms": 50.15701496474377,
+    "throughput_p95_ms": 58.947655323404355,
+    "throughput_max_ms": 75.81138258789632,
+    "throughput_p99_ms": 70.63863349792709,
+    "total_transactions": 200,
+    "error_count": 36,
+    "error_rate": 9.046573177787497,
+    "external_call_count": 50,
+    "external_avg_ms": 81.13623515481027,
+    "external_p95_ms": 121.24328032226305,
+    "external_max_ms": 199.23757662783538,
+    "external_p99_ms": 179.97767843095343,
+    "external_error_count": 1,
+    "external_error_rate": 0.1961417126936299,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 199.552638015314,
+    "db_p95_ms": 368.5042034747235,
+    "db_max_ms": 995.26118632893,
+    "db_p99": 732.9265207653805,
+    "db_error_count": 10,
+    "db_error_rate": 14.651306837937698,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T13:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 617.6234541807547,
+    "latency_p95_ms": 1027.8448855573793,
+    "latency_max_ms": 2174.4736736696664,
+    "latency_p99_ms": 1735.3522470855028,
+    "throughput_avg_ms": 49.87300524590907,
+    "throughput_p95_ms": 60.54049310209247,
+    "throughput_max_ms": 74.94574865066605,
+    "throughput_p99_ms": 70.04803943412355,
+    "total_transactions": 200,
+    "error_count": 36,
+    "error_rate": 9.132773421018127,
+    "external_call_count": 50,
+    "external_avg_ms": 78.76169159122085,
+    "external_p95_ms": 114.26293420541643,
+    "external_max_ms": 196.9083656821303,
+    "external_p99_ms": 182.72689399696193,
+    "external_error_count": 1,
+    "external_error_rate": 0.2093116089999342,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 186.38455211706562,
+    "db_p95_ms": 381.6313609383269,
+    "db_max_ms": 1010.9810801823609,
+    "db_p99": 786.1801240558973,
+    "db_error_count": 10,
+    "db_error_rate": 15.48199784257,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T13:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 633.5309055535829,
+    "latency_p95_ms": 1077.7568113070108,
+    "latency_max_ms": 2116.987757436528,
+    "latency_p99_ms": 1707.7545872098249,
+    "throughput_avg_ms": 49.68814860734588,
+    "throughput_p95_ms": 59.12650317420399,
+    "throughput_max_ms": 74.45371878916507,
+    "throughput_p99_ms": 66.90835911754989,
+    "total_transactions": 200,
+    "error_count": 37,
+    "error_rate": 8.939945129706052,
+    "external_call_count": 50,
+    "external_avg_ms": 76.06281756970947,
+    "external_p95_ms": 123.31664058168808,
+    "external_max_ms": 198.252029813355,
+    "external_p99_ms": 179.03736981851299,
+    "external_error_count": 1,
+    "external_error_rate": 0.20733722959348114,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 195.38652082327172,
+    "db_p95_ms": 390.8826850368676,
+    "db_max_ms": 1008.5251910917384,
+    "db_p99": 757.5212229398719,
+    "db_error_count": 10,
+    "db_error_rate": 14.384178051285009,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T14:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 662.9032615618875,
+    "latency_p95_ms": 1098.7663171885686,
+    "latency_max_ms": 2227.9728080767477,
+    "latency_p99_ms": 1839.6393884876416,
+    "throughput_avg_ms": 50.174734193295556,
+    "throughput_p95_ms": 60.47288934500111,
+    "throughput_max_ms": 78.4608429182446,
+    "throughput_p99_ms": 68.32622913602299,
+    "total_transactions": 200,
+    "error_count": 37,
+    "error_rate": 9.165943649190753,
+    "external_call_count": 50,
+    "external_avg_ms": 83.43462152895003,
+    "external_p95_ms": 114.31080297482337,
+    "external_max_ms": 190.85193573840542,
+    "external_p99_ms": 181.47791439036845,
+    "external_error_count": 1,
+    "external_error_rate": 0.20724237588746802,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 199.89050552682332,
+    "db_p95_ms": 391.0862546474954,
+    "db_max_ms": 1054.245675754894,
+    "db_p99": 780.4035049436815,
+    "db_error_count": 10,
+    "db_error_rate": 15.501607325947457,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T14:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 657.8650663040728,
+    "latency_p95_ms": 1165.209040379232,
+    "latency_max_ms": 2220.4338890516337,
+    "latency_p99_ms": 1736.880626006522,
+    "throughput_avg_ms": 47.89311947820318,
+    "throughput_p95_ms": 59.569360243550285,
+    "throughput_max_ms": 75.03794157464591,
+    "throughput_p99_ms": 67.51355623218082,
+    "total_transactions": 200,
+    "error_count": 38,
+    "error_rate": 9.55483878753208,
+    "external_call_count": 50,
+    "external_avg_ms": 79.59681887559074,
+    "external_p95_ms": 119.58757482739371,
+    "external_max_ms": 196.6233589321111,
+    "external_p99_ms": 182.28343840995734,
+    "external_error_count": 1,
+    "external_error_rate": 0.209477552480306,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 198.8818167908181,
+    "db_p95_ms": 416.63646587372034,
+    "db_max_ms": 1023.2402083691596,
+    "db_p99": 798.0451655231998,
+    "db_error_count": 10,
+    "db_error_rate": 15.349908219339136,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T14:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 154.40009406532496,
+    "latency_p95_ms": 245.19300380074634,
+    "latency_max_ms": 520.9614229959442,
+    "latency_p99_ms": 384.9796120751631,
+    "throughput_avg_ms": 101.79665062462018,
+    "throughput_p95_ms": 120.5319700659823,
+    "throughput_max_ms": 151.23170967576212,
+    "throughput_p99_ms": 145.7627059305038,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5083526333324793,
+    "external_call_count": 50,
+    "external_avg_ms": 76.43709023434185,
+    "external_p95_ms": 118.68597263727354,
+    "external_max_ms": 196.82034133511422,
+    "external_p99_ms": 187.1954860948635,
+    "external_error_count": 1,
+    "external_error_rate": 0.2028054550725072,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.997159971683512,
+    "db_p95_ms": 38.248052552011075,
+    "db_max_ms": 96.09439930948103,
+    "db_p99": 78.07373800418837,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T14:59:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 147.60717843736035,
+    "latency_p95_ms": 245.54262868787976,
+    "latency_max_ms": 502.0819571721289,
+    "latency_p99_ms": 388.76767570477296,
+    "throughput_avg_ms": 101.9823617318598,
+    "throughput_p95_ms": 117.80476130066742,
+    "throughput_max_ms": 145.95899385266307,
+    "throughput_p99_ms": 143.9166857612518,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5241974399656513,
+    "external_call_count": 50,
+    "external_avg_ms": 82.8698731450425,
+    "external_p95_ms": 117.38869408237045,
+    "external_max_ms": 202.32596151960834,
+    "external_p99_ms": 181.65730440846158,
+    "external_error_count": 1,
+    "external_error_rate": 0.2014640343885281,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.942014460064666,
+    "db_p95_ms": 38.78342448336275,
+    "db_max_ms": 100.19296491759229,
+    "db_p99": 77.11629473342032,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T15:14:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 154.6725683429851,
+    "latency_p95_ms": 259.2264894476632,
+    "latency_max_ms": 501.7952980510798,
+    "latency_p99_ms": 404.4351269659583,
+    "throughput_avg_ms": 97.98858541354521,
+    "throughput_p95_ms": 115.15964412654108,
+    "throughput_max_ms": 149.312252433605,
+    "throughput_p99_ms": 138.41836741740434,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5194157556605267,
+    "external_call_count": 50,
+    "external_avg_ms": 81.40164035719087,
+    "external_p95_ms": 122.53545179881972,
+    "external_max_ms": 197.21522706610216,
+    "external_p99_ms": 185.65125326707297,
+    "external_error_count": 1,
+    "external_error_rate": 0.19131413792550137,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.702246602438162,
+    "db_p95_ms": 38.22350372109979,
+    "db_max_ms": 102.60771881275959,
+    "db_p99": 80.91219398621719,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T15:29:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 157.47520384278985,
+    "latency_p95_ms": 239.13102979490736,
+    "latency_max_ms": 499.3682487576159,
+    "latency_p99_ms": 392.26136158024786,
+    "throughput_avg_ms": 102.29825716034657,
+    "throughput_p95_ms": 114.97972215509574,
+    "throughput_max_ms": 144.76398165857088,
+    "throughput_p99_ms": 138.51164103053438,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5215741110008573,
+    "external_call_count": 50,
+    "external_avg_ms": 76.28112895480956,
+    "external_p95_ms": 115.30358749934469,
+    "external_max_ms": 201.3703217264215,
+    "external_p99_ms": 172.5003962710379,
+    "external_error_count": 1,
+    "external_error_rate": 0.19454394159296282,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 19.13245963261778,
+    "db_p95_ms": 41.57488668629111,
+    "db_max_ms": 103.07178013973073,
+    "db_p99": 78.08938268564191,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  },
+  {
+    "timestamp": "2026-02-02T15:44:36.187177",
+    "service_name": "service-50540",
+    "app_id": "50540",
+    "host_hostnames": [
+      "host-50540-01",
+      "host-50540-02"
+    ],
+    "latency_avg_ms": 148.7391391044653,
+    "latency_p95_ms": 259.993682177522,
+    "latency_max_ms": 489.0714233713618,
+    "latency_p99_ms": 380.6830300010697,
+    "throughput_avg_ms": 99.6324985818255,
+    "throughput_p95_ms": 122.40931471385379,
+    "throughput_max_ms": 149.68781184107684,
+    "throughput_p99_ms": 136.38721206996885,
+    "total_transactions": 400,
+    "error_count": 2,
+    "error_rate": 0.5240254449389159,
+    "external_call_count": 50,
+    "external_avg_ms": 82.2744510280613,
+    "external_p95_ms": 123.23074723796628,
+    "external_max_ms": 198.9530744604875,
+    "external_p99_ms": 187.41078442160824,
+    "external_error_count": 1,
+    "external_error_rate": 0.20520578726575125,
+    "external_destinations": [
+      "payment-service",
+      "inventory-service"
+    ],
+    "db_query_count": 200,
+    "db_avg_ms": 20.300869905975926,
+    "db_p95_ms": 38.18936838026828,
+    "db_max_ms": 103.57622903964089,
+    "db_p99": 78.39190067578534,
+    "db_error_count": 0,
+    "db_error_rate": 0.0,
+    "db_types": [
+      "postgresql"
+    ],
+    "db_instances": [
+      "orders-db-primary"
+    ]
+  }
+]

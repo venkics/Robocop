@@ -1,0 +1,345 @@
+{
+  "app_id": "50540",
+  "incident_time": "2024-11-30T14:30:00Z",
+  "rules_evaluated": 16,
+  "full_matches": 0,
+  "partial_matches": 3,
+  "alert_insights": [
+    "\u2705 1 alert fired within the anomaly window",
+    "\ud83d\udfe1 MODERATE precursor activity detected"
+  ],
+  "primary_match": {
+    "rule_id": "db_connection_exhaustion",
+    "rule_name": "Database Connection Pool Exhaustion",
+    "severity": "CRITICAL",
+    "match_type": "partial",
+    "weighted_score": 0.55,
+    "conditions_met": 2,
+    "total_conditions": 4,
+    "confidence": 0.5075000000000001,
+    "confidence_level": "LOW",
+    "condition_results": [
+      {
+        "condition_id": "db_latency_spike",
+        "field": "db_avg_ms",
+        "met": true,
+        "weight": 0.3,
+        "expected": "spike_ratio 3.0",
+        "actual": "12.5x baseline",
+        "description": "DB query latency spiked significantly"
+      },
+      {
+        "condition_id": "error_spike",
+        "field": "error_rate",
+        "met": false,
+        "weight": 0.25,
+        "expected": "> 5.0",
+        "actual": "No anomaly detected",
+        "description": "Error rate exceeded 5%"
+      },
+      {
+        "condition_id": "latency_spike",
+        "field": "latency_avg_ms",
+        "met": true,
+        "weight": 0.25,
+        "expected": "spike_ratio 2.0",
+        "actual": "5.2x baseline",
+        "description": "Transaction latency spiked"
+      },
+      {
+        "condition_id": "db_error_spike",
+        "field": "db_error_rate",
+        "met": false,
+        "weight": 0.2,
+        "expected": "> 2.0",
+        "actual": "No anomaly detected",
+        "description": "Database errors increased"
+      }
+    ],
+    "evidence_results": [
+      {
+        "evidence_id": "grafana_db_alert",
+        "found": true,
+        "boost": 0.1,
+        "description": "Grafana alert related to database"
+      }
+    ],
+    "evidence_boost": 0.1,
+    "precursor_boost": 0.05,
+    "root_cause": {
+      "summary": "Database Connection Pool Exhaustion",
+      "explanation": "The application is unable to acquire database connections, likely due to pool size limits, slow queries holding connections, or connection leaks in the application code.\n",
+      "common_causes": [
+        "Long-running or blocking database queries",
+        "Insufficient connection pool size",
+        "Connection leaks (connections not returned to pool)",
+        "Database server performance issues"
+      ]
+    },
+    "actions": [
+      {
+        "priority": 1,
+        "action": "Check connection pool metrics",
+        "details": "Review active connections, pool size, wait time in Elastic APM"
+      },
+      {
+        "priority": 2,
+        "action": "Analyze slow queries",
+        "details": "Check database for long-running queries, blocking sessions"
+      },
+      {
+        "priority": 3,
+        "action": "Contact DBA team",
+        "details": "Investigate table locks, connection limits, database health"
+      }
+    ],
+    "evidence_summary": [
+      "db_avg_ms: 12.5x baseline (DB query latency spiked significantly)",
+      "latency_avg_ms: 5.2x baseline (Transaction latency spiked)",
+      "[Evidence] Grafana alert related to database",
+      "Precursor alert activity detected (+5% confidence)"
+    ]
+  },
+  "all_matches": [
+    {
+      "rule_id": "db_connection_exhaustion",
+      "rule_name": "Database Connection Pool Exhaustion",
+      "severity": "CRITICAL",
+      "match_type": "partial",
+      "weighted_score": 0.55,
+      "conditions_met": 2,
+      "total_conditions": 4,
+      "confidence": 0.5075000000000001,
+      "confidence_level": "LOW",
+      "condition_results": [
+        {
+          "condition_id": "db_latency_spike",
+          "field": "db_avg_ms",
+          "met": true,
+          "weight": 0.3,
+          "expected": "spike_ratio 3.0",
+          "actual": "12.5x baseline",
+          "description": "DB query latency spiked significantly"
+        },
+        {
+          "condition_id": "error_spike",
+          "field": "error_rate",
+          "met": false,
+          "weight": 0.25,
+          "expected": "> 5.0",
+          "actual": "No anomaly detected",
+          "description": "Error rate exceeded 5%"
+        },
+        {
+          "condition_id": "latency_spike",
+          "field": "latency_avg_ms",
+          "met": true,
+          "weight": 0.25,
+          "expected": "spike_ratio 2.0",
+          "actual": "5.2x baseline",
+          "description": "Transaction latency spiked"
+        },
+        {
+          "condition_id": "db_error_spike",
+          "field": "db_error_rate",
+          "met": false,
+          "weight": 0.2,
+          "expected": "> 2.0",
+          "actual": "No anomaly detected",
+          "description": "Database errors increased"
+        }
+      ],
+      "evidence_results": [
+        {
+          "evidence_id": "grafana_db_alert",
+          "found": true,
+          "boost": 0.1,
+          "description": "Grafana alert related to database"
+        }
+      ],
+      "evidence_boost": 0.1,
+      "precursor_boost": 0.05,
+      "root_cause": {
+        "summary": "Database Connection Pool Exhaustion",
+        "explanation": "The application is unable to acquire database connections, likely due to pool size limits, slow queries holding connections, or connection leaks in the application code.\n",
+        "common_causes": [
+          "Long-running or blocking database queries",
+          "Insufficient connection pool size",
+          "Connection leaks (connections not returned to pool)",
+          "Database server performance issues"
+        ]
+      },
+      "actions": [
+        {
+          "priority": 1,
+          "action": "Check connection pool metrics",
+          "details": "Review active connections, pool size, wait time in Elastic APM"
+        },
+        {
+          "priority": 2,
+          "action": "Analyze slow queries",
+          "details": "Check database for long-running queries, blocking sessions"
+        },
+        {
+          "priority": 3,
+          "action": "Contact DBA team",
+          "details": "Investigate table locks, connection limits, database health"
+        }
+      ],
+      "evidence_summary": [
+        "db_avg_ms: 12.5x baseline (DB query latency spiked significantly)",
+        "latency_avg_ms: 5.2x baseline (Transaction latency spiked)",
+        "[Evidence] Grafana alert related to database",
+        "Precursor alert activity detected (+5% confidence)"
+      ]
+    },
+    {
+      "rule_id": "disk_io_saturation",
+      "rule_name": "Disk I/O Saturation",
+      "severity": "HIGH",
+      "match_type": "partial",
+      "weighted_score": 0.5,
+      "conditions_met": 2,
+      "total_conditions": 3,
+      "confidence": 0.47500000000000003,
+      "confidence_level": "LOW",
+      "condition_results": [
+        {
+          "condition_id": "io_time_high",
+          "field": "sys_diskio_io_time_ms",
+          "met": false,
+          "weight": 0.5,
+          "expected": "spike_ratio 3.0",
+          "actual": "No anomaly detected",
+          "description": "Disk I/O time spiked"
+        },
+        {
+          "condition_id": "latency_spike",
+          "field": "latency_avg_ms",
+          "met": true,
+          "weight": 0.3,
+          "expected": "spike_ratio 2.0",
+          "actual": "5.2x baseline",
+          "description": "Application latency impacted"
+        },
+        {
+          "condition_id": "db_latency",
+          "field": "db_avg_ms",
+          "met": true,
+          "weight": 0.2,
+          "expected": "spike_ratio 2.0",
+          "actual": "12.5x baseline",
+          "description": "Database latency increased (disk-bound)"
+        }
+      ],
+      "evidence_results": [
+        {
+          "evidence_id": "grafana_disk_alert",
+          "found": true,
+          "boost": 0.1,
+          "description": "Disk-related Grafana alert"
+        }
+      ],
+      "evidence_boost": 0.1,
+      "precursor_boost": 0.05,
+      "root_cause": {
+        "summary": "Disk I/O Saturation",
+        "explanation": "Disk I/O is saturated, causing high latency for database and file operations.\n",
+        "common_causes": [
+          "Heavy write workload",
+          "Backup or batch jobs running",
+          "Slow storage backend",
+          "RAID rebuild or disk failure"
+        ]
+      },
+      "actions": [
+        {
+          "priority": 1,
+          "action": "Check disk metrics",
+          "details": "Review IOPS and throughput per disk"
+        },
+        {
+          "priority": 2,
+          "action": "Identify heavy writers",
+          "details": "Check which process is generating I/O"
+        }
+      ],
+      "evidence_summary": [
+        "latency_avg_ms: 5.2x baseline (Application latency impacted)",
+        "db_avg_ms: 12.5x baseline (Database latency increased (disk-bound))",
+        "[Evidence] Disk-related Grafana alert",
+        "Precursor alert activity detected (+5% confidence)"
+      ]
+    },
+    {
+      "rule_id": "db_p95_degradation",
+      "rule_name": "Database P95 Latency Degradation",
+      "severity": "HIGH",
+      "match_type": "partial",
+      "weighted_score": 0.6,
+      "conditions_met": 2,
+      "total_conditions": 3,
+      "confidence": 0.44,
+      "confidence_level": "VERY_LOW",
+      "condition_results": [
+        {
+          "condition_id": "db_p95_spike",
+          "field": "db_p95_ms",
+          "met": false,
+          "weight": 0.4,
+          "expected": "spike_ratio 2.0",
+          "actual": "No anomaly detected",
+          "description": "DB P95 latency spiked"
+        },
+        {
+          "condition_id": "db_avg_spike",
+          "field": "db_avg_ms",
+          "met": true,
+          "weight": 0.35,
+          "expected": "spike_ratio 1.5",
+          "actual": "12.5x baseline",
+          "description": "DB average also elevated"
+        },
+        {
+          "condition_id": "latency_impact",
+          "field": "latency_avg_ms",
+          "met": true,
+          "weight": 0.25,
+          "expected": "spike_ratio 1.5",
+          "actual": "5.2x baseline",
+          "description": "Overall latency impacted"
+        }
+      ],
+      "evidence_results": [],
+      "evidence_boost": 0.0,
+      "precursor_boost": 0.05,
+      "root_cause": {
+        "summary": "Database P95 Latency Degradation",
+        "explanation": "Database queries are experiencing tail latency issues, likely due to lock contention, missing indexes, or full table scans.\n",
+        "common_causes": [
+          "Missing or stale indexes",
+          "Table locks or blocking queries",
+          "Statistics out of date",
+          "Schema changes"
+        ]
+      },
+      "actions": [
+        {
+          "priority": 1,
+          "action": "Check slow query log",
+          "details": "Identify queries with high execution time"
+        },
+        {
+          "priority": 2,
+          "action": "Review execution plans",
+          "details": "Check for full scans or inefficient joins"
+        }
+      ],
+      "evidence_summary": [
+        "db_avg_ms: 12.5x baseline (DB average also elevated)",
+        "latency_avg_ms: 5.2x baseline (Overall latency impacted)",
+        "Precursor alert activity detected (+5% confidence)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "alert_id": "cpu_high_50540_4468",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T03:04:11.979060+00:00",
+    "alert_rule": "CPU Load High",
+    "alert_desc": "CPU usage exceeded 90% threshold",
+    "occurrence": 4,
+    "alert_link": "http://localhost:3000/alerting/grafana/cpu_high",
+    "status": "firing"
+  },
+  {
+    "alert_id": "cpu_high_50540_1520",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T04:19:11.979060+00:00",
+    "alert_rule": "CPU Load High",
+    "alert_desc": "CPU usage exceeded 90% threshold",
+    "occurrence": 2,
+    "alert_link": "http://localhost:3000/alerting/grafana/cpu_high",
+    "status": "firing"
+  },
+  {
+    "alert_id": "cpu_high_50540_9432",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T05:34:11.979060+00:00",
+    "alert_rule": "CPU Load High",
+    "alert_desc": "CPU usage exceeded 90% threshold",
+    "occurrence": 3,
+    "alert_link": "http://localhost:3000/alerting/grafana/cpu_high",
+    "status": "firing"
+  },
+  {
+    "alert_id": "cpu_high_50540_3552",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T06:34:11.979060+00:00",
+    "alert_rule": "CPU Load High",
+    "alert_desc": "CPU usage exceeded 90% threshold",
+    "occurrence": 7,
+    "alert_link": "http://localhost:3000/alerting/grafana/cpu_high",
+    "status": "firing"
+  },
+  {
+    "alert_id": "cpu_high_50540_2694",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T06:49:11.979060+00:00",
+    "alert_rule": "CPU Load High",
+    "alert_desc": "CPU usage exceeded 90% threshold",
+    "occurrence": 7,
+    "alert_link": "http://localhost:3000/alerting/grafana/cpu_high",
+    "status": "firing"
+  }
+]

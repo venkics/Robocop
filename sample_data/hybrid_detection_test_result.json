@@ -1,0 +1,468 @@
+{
+  "detection_result": {
+    "app_id": "TEST_APP",
+    "detection_time": "2026-02-02T15:12:28.753107",
+    "trace_anomalies": [
+      {
+        "rank": 3,
+        "metric": "latency_avg_ms",
+        "source": "traces",
+        "severity": "CRITICAL",
+        "score": 2.019,
+        "z_score_max": 53.580814420059475,
+        "deviation_pct": 155.69617698446456,
+        "baseline": {
+          "mean": 150.31117451185207,
+          "std": 4.36777146500008
+        },
+        "observed": {
+          "avg": 359.0792752436922,
+          "max": 488.6391421357779
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 5,
+        "metric": "latency_p95_ms",
+        "source": "traces",
+        "severity": "HIGH",
+        "score": 1.974,
+        "z_score_max": 46.89986749213115,
+        "deviation_pct": 142.0912853724094,
+        "baseline": {
+          "mean": 250.10680943610603,
+          "std": 7.577419710009014
+        },
+        "observed": {
+          "avg": 590.5800422448473,
+          "max": 779.400858824663
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 6,
+        "metric": "latency_max_ms",
+        "source": "traces",
+        "severity": "HIGH",
+        "score": 1.961,
+        "z_score_max": 49.97353823974955,
+        "deviation_pct": 138.44757228413306,
+        "baseline": {
+          "mean": 500.8230533363833,
+          "std": 13.874890256058972
+        },
+        "observed": {
+          "avg": 1183.895766416174,
+          "max": 1641.9657407936818
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 4,
+        "metric": "latency_p99_ms",
+        "source": "traces",
+        "severity": "CRITICAL",
+        "score": 1.979,
+        "z_score_max": 52.21419544549938,
+        "deviation_pct": 143.66233895586012,
+        "baseline": {
+          "mean": 401.6128186323578,
+          "std": 11.04999059874499
+        },
+        "observed": {
+          "avg": 960.7171234636129,
+          "max": 1293.0073045918343
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 7,
+        "metric": "throughput_avg_ms",
+        "source": "traces",
+        "severity": "MEDIUM",
+        "score": 0.562,
+        "z_score_max": 12.85681947917712,
+        "deviation_pct": 40.137809888398195,
+        "baseline": {
+          "mean": 100.11465926759267,
+          "std": 3.125487736086334
+        },
+        "observed": {
+          "avg": 69.21321573209477,
+          "max": 102.02425652482896
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 1,
+        "metric": "error_count",
+        "source": "traces",
+        "severity": "CRITICAL",
+        "score": 2.833,
+        "z_score_max": 800.0,
+        "deviation_pct": 400.0,
+        "baseline": {
+          "mean": 2.0,
+          "std": 0.01
+        },
+        "observed": {
+          "avg": 8.75,
+          "max": "12"
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 2,
+        "metric": "error_rate",
+        "source": "traces",
+        "severity": "CRITICAL",
+        "score": 2.803,
+        "z_score_max": 127.65207510026504,
+        "deviation_pct": 390.81381968145195,
+        "baseline": {
+          "mean": 0.4994243534948528,
+          "std": 0.01529015012705092
+        },
+        "observed": {
+          "avg": 2.273005897745038,
+          "max": 3.146512254013074
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      }
+    ],
+    "system_anomalies": [],
+    "process_anomalies": [],
+    "unified_anomalies": [
+      {
+        "rank": 1,
+        "metric": "error_count",
+        "source": "traces",
+        "severity": "CRITICAL",
+        "score": 2.833,
+        "z_score_max": 800.0,
+        "deviation_pct": 400.0,
+        "baseline": {
+          "mean": 2.0,
+          "std": 0.01
+        },
+        "observed": {
+          "avg": 8.75,
+          "max": "12"
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 2,
+        "metric": "error_rate",
+        "source": "traces",
+        "severity": "CRITICAL",
+        "score": 2.803,
+        "z_score_max": 127.65207510026504,
+        "deviation_pct": 390.81381968145195,
+        "baseline": {
+          "mean": 0.4994243534948528,
+          "std": 0.01529015012705092
+        },
+        "observed": {
+          "avg": 2.273005897745038,
+          "max": 3.146512254013074
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 3,
+        "metric": "latency_avg_ms",
+        "source": "traces",
+        "severity": "CRITICAL",
+        "score": 2.019,
+        "z_score_max": 53.580814420059475,
+        "deviation_pct": 155.69617698446456,
+        "baseline": {
+          "mean": 150.31117451185207,
+          "std": 4.36777146500008
+        },
+        "observed": {
+          "avg": 359.0792752436922,
+          "max": 488.6391421357779
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 4,
+        "metric": "latency_p99_ms",
+        "source": "traces",
+        "severity": "CRITICAL",
+        "score": 1.979,
+        "z_score_max": 52.21419544549938,
+        "deviation_pct": 143.66233895586012,
+        "baseline": {
+          "mean": 401.6128186323578,
+          "std": 11.04999059874499
+        },
+        "observed": {
+          "avg": 960.7171234636129,
+          "max": 1293.0073045918343
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 5,
+        "metric": "latency_p95_ms",
+        "source": "traces",
+        "severity": "HIGH",
+        "score": 1.974,
+        "z_score_max": 46.89986749213115,
+        "deviation_pct": 142.0912853724094,
+        "baseline": {
+          "mean": 250.10680943610603,
+          "std": 7.577419710009014
+        },
+        "observed": {
+          "avg": 590.5800422448473,
+          "max": 779.400858824663
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 6,
+        "metric": "latency_max_ms",
+        "source": "traces",
+        "severity": "HIGH",
+        "score": 1.961,
+        "z_score_max": 49.97353823974955,
+        "deviation_pct": 138.44757228413306,
+        "baseline": {
+          "mean": 500.8230533363833,
+          "std": 13.874890256058972
+        },
+        "observed": {
+          "avg": 1183.895766416174,
+          "max": 1641.9657407936818
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      },
+      {
+        "rank": 7,
+        "metric": "throughput_avg_ms",
+        "source": "traces",
+        "severity": "MEDIUM",
+        "score": 0.562,
+        "z_score_max": 12.85681947917712,
+        "deviation_pct": 40.137809888398195,
+        "baseline": {
+          "mean": 100.11465926759267,
+          "std": 3.125487736086334
+        },
+        "observed": {
+          "avg": 69.21321573209477,
+          "max": 102.02425652482896
+        },
+        "window": {
+          "start_bucket": 76,
+          "end_bucket": 95
+        },
+        "hostnames": [
+          "host-app-02",
+          "host-app-01"
+        ],
+        "context": {}
+      }
+    ],
+    "cross_source_correlations": [],
+    "total_anomalies": 7,
+    "severity_summary": {
+      "CRITICAL": 4,
+      "HIGH": 2,
+      "MEDIUM": 1,
+      "LOW": 0
+    },
+    "affected_hosts": [
+      "host-app-02",
+      "host-app-01"
+    ]
+  },
+  "heuristic_result": {
+    "primary_match": {
+      "rule_id": "cpu_saturation",
+      "rule_name": "CPU Saturation",
+      "severity": "HIGH",
+      "match_type": "partial",
+      "weighted_score": 0.6,
+      "conditions_met": 2,
+      "total_conditions": 3,
+      "confidence": 0.49,
+      "confidence_level": "LOW",
+      "condition_results": [
+        {
+          "condition_id": "cpu_high",
+          "field": "sys_cpu_total_pct_avg",
+          "met": false,
+          "weight": 0.4,
+          "expected": "> 85.0",
+          "actual": "No anomaly detected",
+          "description": "CPU usage exceeded 85%"
+        },
+        {
+          "condition_id": "latency_increase",
+          "field": "latency_avg_ms",
+          "met": "True",
+          "weight": 0.3,
+          "expected": "spike_ratio 2.0",
+          "actual": "2.4x baseline",
+          "description": "Latency increased due to CPU contention"
+        },
+        {
+          "condition_id": "throughput_drop",
+          "field": "throughput_avg_ms",
+          "met": "True",
+          "weight": 0.3,
+          "expected": "drop_ratio 0.7",
+          "actual": "0.69x baseline",
+          "description": "Throughput dropped"
+        }
+      ],
+      "evidence_results": [
+        {
+          "evidence_id": "grafana_cpu_alert",
+          "found": true,
+          "boost": 0.1,
+          "description": "CPU-related Grafana alert"
+        }
+      ],
+      "evidence_boost": 0.1,
+      "precursor_boost": 0.0,
+      "root_cause": {
+        "summary": "CPU Saturation",
+        "explanation": "CPU resources are exhausted, causing request queuing and latency.\n",
+        "common_causes": [
+          "Inefficient code or algorithms",
+          "Unexpected traffic spike",
+          "Background job competition"
+        ]
+      },
+      "actions": [
+        {
+          "priority": 1,
+          "action": "Check CPU metrics by process",
+          "details": "Identify which process is consuming CPU"
+        },
+        {
+          "priority": 2,
+          "action": "Scale horizontally",
+          "details": "Add more instances if traffic-related"
+        }
+      ],
+      "evidence_summary": [
+        "latency_avg_ms: 2.4x baseline (Latency increased due to CPU contention)",
+        "throughput_avg_ms: 0.69x baseline (Throughput dropped)",
+        "[Evidence] CPU-related Grafana alert"
+      ]
+    },
+    "confidence": 0.49,
+    "match_count": 3
+  }
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "alert_id": "error_rate_50540_8961",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T02:34:14.450923+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 6,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  },
+  {
+    "alert_id": "external_timeout_50540_9559",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T02:49:14.450923+00:00",
+    "alert_rule": "External Service Timeout",
+    "alert_desc": "Downstream service response time exceeded 10s",
+    "occurrence": 8,
+    "alert_link": "http://localhost:3000/alerting/grafana/external_timeout",
+    "status": "firing"
+  },
+  {
+    "alert_id": "external_timeout_50540_9249",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T03:04:14.450923+00:00",
+    "alert_rule": "External Service Timeout",
+    "alert_desc": "Downstream service response time exceeded 10s",
+    "occurrence": 9,
+    "alert_link": "http://localhost:3000/alerting/grafana/external_timeout",
+    "status": "firing"
+  },
+  {
+    "alert_id": "external_timeout_50540_3252",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T04:04:14.450923+00:00",
+    "alert_rule": "External Service Timeout",
+    "alert_desc": "Downstream service response time exceeded 10s",
+    "occurrence": 10,
+    "alert_link": "http://localhost:3000/alerting/grafana/external_timeout",
+    "status": "firing"
+  },
+  {
+    "alert_id": "external_timeout_50540_2838",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T04:49:14.450923+00:00",
+    "alert_rule": "External Service Timeout",
+    "alert_desc": "Downstream service response time exceeded 10s",
+    "occurrence": 1,
+    "alert_link": "http://localhost:3000/alerting/grafana/external_timeout",
+    "status": "firing"
+  },
+  {
+    "alert_id": "error_rate_50540_6350",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T04:49:14.450923+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 2,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  },
+  {
+    "alert_id": "external_timeout_50540_5696",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T05:19:14.450923+00:00",
+    "alert_rule": "External Service Timeout",
+    "alert_desc": "Downstream service response time exceeded 10s",
+    "occurrence": 9,
+    "alert_link": "http://localhost:3000/alerting/grafana/external_timeout",
+    "status": "firing"
+  },
+  {
+    "alert_id": "error_rate_50540_6008",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T05:34:14.450923+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 3,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  },
+  {
+    "alert_id": "error_rate_50540_4416",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T05:49:14.450923+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 8,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  },
+  {
+    "alert_id": "external_timeout_50540_8841",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T06:04:14.450923+00:00",
+    "alert_rule": "External Service Timeout",
+    "alert_desc": "Downstream service response time exceeded 10s",
+    "occurrence": 2,
+    "alert_link": "http://localhost:3000/alerting/grafana/external_timeout",
+    "status": "firing"
+  },
+  {
+    "alert_id": "error_rate_50540_8897",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T06:04:14.450923+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 1,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  },
+  {
+    "alert_id": "external_timeout_50540_7837",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T06:49:14.450923+00:00",
+    "alert_rule": "External Service Timeout",
+    "alert_desc": "Downstream service response time exceeded 10s",
+    "occurrence": 4,
+    "alert_link": "http://localhost:3000/alerting/grafana/external_timeout",
+    "status": "firing"
+  },
+  {
+    "alert_id": "error_rate_50540_8201",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T06:49:14.450923+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 1,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  },
+  {
+    "alert_id": "error_rate_50540_4211",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T07:04:14.450923+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 1,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "alert_id": "db_latency_50540_7302",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T02:34:09.519207+00:00",
+    "alert_rule": "Database Latency High",
+    "alert_desc": "Database query latency exceeded 500ms p95",
+    "occurrence": 2,
+    "alert_link": "http://localhost:3000/alerting/grafana/db_latency",
+    "status": "firing"
+  },
+  {
+    "alert_id": "db_latency_50540_7724",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T02:49:09.519207+00:00",
+    "alert_rule": "Database Latency High",
+    "alert_desc": "Database query latency exceeded 500ms p95",
+    "occurrence": 8,
+    "alert_link": "http://localhost:3000/alerting/grafana/db_latency",
+    "status": "firing"
+  },
+  {
+    "alert_id": "error_rate_50540_3146",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T04:04:09.519207+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 4,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  },
+  {
+    "alert_id": "db_latency_50540_6928",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T04:34:09.519207+00:00",
+    "alert_rule": "Database Latency High",
+    "alert_desc": "Database query latency exceeded 500ms p95",
+    "occurrence": 9,
+    "alert_link": "http://localhost:3000/alerting/grafana/db_latency",
+    "status": "firing"
+  },
+  {
+    "alert_id": "db_latency_50540_1016",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T05:04:09.519207+00:00",
+    "alert_rule": "Database Latency High",
+    "alert_desc": "Database query latency exceeded 500ms p95",
+    "occurrence": 5,
+    "alert_link": "http://localhost:3000/alerting/grafana/db_latency",
+    "status": "firing"
+  },
+  {
+    "alert_id": "error_rate_50540_9552",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T05:34:09.519207+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 1,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  },
+  {
+    "alert_id": "error_rate_50540_4120",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T06:04:09.519207+00:00",
+    "alert_rule": "Error Rate Spike",
+    "alert_desc": "Error rate exceeded 5% threshold",
+    "occurrence": 2,
+    "alert_link": "http://localhost:3000/alerting/grafana/error_rate",
+    "status": "firing"
+  },
+  {
+    "alert_id": "db_latency_50540_6675",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T06:19:09.519207+00:00",
+    "alert_rule": "Database Latency High",
+    "alert_desc": "Database query latency exceeded 500ms p95",
+    "occurrence": 2,
+    "alert_link": "http://localhost:3000/alerting/grafana/db_latency",
+    "status": "firing"
+  },
+  {
+    "alert_id": "db_latency_50540_3188",
+    "app_id": "50540",
+    "timestamp": "2026-02-02T06:34:09.519207+00:00",
+    "alert_rule": "Database Latency High",
+    "alert_desc": "Database query latency exceeded 500ms p95",
+    "occurrence": 4,
+    "alert_link": "http://localhost:3000/alerting/grafana/db_latency",
+    "status": "firing"
+  }
+]
